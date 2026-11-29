@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WineDB — Fine Wine Database of 3,675 Vintage Records</title>
-    <meta name="description" content="Download 3,675 fine wine vintage records as SQLite or 7 normalized CSVs: wineries, wines, vintages, varietal blends, tasting profiles and appellations. Free 59-vintage sample.">
+    <meta name="description" content="3,675 fine wine vintage records as SQLite, SQL, CSV and JSON: wineries, wines, varietal blends, tasting descriptors, appellations. Free 59-vintage sample.">
     <meta name="author" content="WineDB Initiative">
     <meta name="robots" content="index, follow">
     <meta name="google-site-verification" content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" />
@@ -23,6 +23,7 @@
     <meta property="og:locale:alternate" content="fr_FR">
     <meta property="og:locale:alternate" content="pt_BR">
     <script src="/i18n/i18n.js?v=5" defer></script>
+    <script src="/i18n/attribution.js?v=1" defer></script>
     <!-- /i18n:alternates -->
     <link rel="manifest" href="site.webmanifest">
     <meta name="theme-color" content="#1a0b12">
@@ -40,16 +41,121 @@
       "@context": "https://schema.org",
       "@type": "Dataset",
       "name": "WineDB — Relational Fine Wine & Vintage Varietal Database",
-      "description": "Free CC BY 4.0 sample of WineDB, a relational fine wine database in third normal form (3NF): wineries, wines, vintages (ABV, bottle volume, aging, release price), varietal blend percentages, tasting descriptors and appellations.",
-      "url": "https://winedb.dataengineered.io",
-      "creator": {"@type": "Organization", "name": "WineDB Initiative", "url": "https://winedb.dataengineered.io"},
+      "description": "WineDB is a relational fine wine database in third normal form (3NF): 3,675 vintage records for 143 wines from 106 wineries, with 7,746 varietal blend records, 18,315 tasting descriptors, 57 appellations and a 3,746-row data_sources table. The full snapshot ships as SQLite, a SQL dump, CSV and JSON with a data dictionary and a commercial licence; a free 59-vintage sample is available as CSV and a SQLite preview under CC BY 4.0.",
+      "url": "https://winedb.dataengineered.io/",
+      "sameAs": [
+        "https://www.kaggle.com/datasets/dataengineered/winedb-fine-wines-and-vintages",
+        "https://huggingface.co/datasets/Ichlibitiche/winedb-fine-wines-and-vintages"
+      ],
+      "creator": {
+        "@type": "Organization",
+        "name": "DataEngineered",
+        "url": "https://dataengineered.io"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "DataEngineered",
+        "url": "https://dataengineered.io"
+      },
       "license": "https://creativecommons.org/licenses/by/4.0/",
-      "isAccessibleForFree": true,
+      "dateModified": "2026-09-27",
+      "version": "2026.09",
+      "keywords": [
+        "fine wine database",
+        "wine vintages",
+        "varietal blends",
+        "grape varieties",
+        "tasting descriptors",
+        "appellations",
+        "wineries",
+        "SQLite",
+        "relational database",
+        "3NF"
+      ],
       "variableMeasured": [
-        "alcohol by volume percentage",
-        "bottle volume in milliliters",
-        "varietal composition blend percentages"
-      ]
+        {
+          "@type": "PropertyValue",
+          "name": "vintage_year",
+          "description": "Vintage year of the wine row"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "abv_percent",
+          "description": "Alcohol by volume in percent"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "bottle_volume_ml",
+          "description": "Bottle volume in milliliters"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "aging_regime",
+          "description": "Cask or barrel maturation, as entered"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "release_price_usd",
+          "description": "Release price in US dollars, as entered"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "valuation_index_usd",
+          "description": "Modelled valuation index in US dollars, computed from the release price and the year; not an observed sale price"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "residual_sugar_g_l",
+          "description": "Residual sugar in grams per liter, as entered per wine"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "acidity_g_l",
+          "description": "Acidity in grams per liter, as entered per wine"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "variety_name",
+          "description": "Grape variety of a blend row"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "percent",
+          "description": "Share of the grape variety in the vintage blend"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "descriptor",
+          "description": "Tasting keyword of the vintage"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "classification",
+          "description": "Appellation class label, as entered"
+        }
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "WineDB free sample: vintages CSV",
+          "contentUrl": "https://winedb.dataengineered.io/samples/vintages.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "WineDB free sample: SQLite preview",
+          "contentUrl": "https://winedb.dataengineered.io/samples/winedb.sqlite",
+          "encodingFormat": "application/vnd.sqlite3"
+        }
+      ],
+      "isAccessibleForFree": false,
+      "offers": {
+        "@type": "Offer",
+        "price": "49.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://buy.stripe.com/bJe8wQf3GdrobDZ0A038407?client_reference_id=winedb_en_home"
+      }
     }
     </script>
 
@@ -61,18 +167,66 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why does WineDB enforce database-level blend sum constraints?",
+          "name": "What does the $49 Full Dataset Snapshot include?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Unlike flat spreadsheets where varietal blends often sum to mathematical impossibilities like 105%, WineDB enforces a SQLite trigger (`trg_check_blend_sum_insert`) that verifies the total varietal blend percentage for any vintage never exceeds 100.001% (`ABORT`)."
+            "text": "The complete relational database: 3,675 vintage records for 143 wines from 106 wineries, 7,746 varietal blend records, 18,315 tasting descriptors, 57 appellations and a 3,746-row data_sources table. It ships as a SQLite database, a SQL dump, 7 CSV files and 7 JSON files, with a data dictionary and a commercial licence."
           }
         },
         {
           "@type": "Question",
-          "name": "What is included in the Free Sample versus the $49 Full Dataset Snapshot?",
+          "name": "What is in the free sample?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Free Sample (`samples/`) includes 59 sample vintages across 6 CSV tables (plus a SQLite preview) ($0 / CC BY 4.0). The $49 Full Dataset Snapshot contains the complete relational database (3,675 vintage records, 106 winery records, 143 wines, 57 appellations and a 3,746-row data_sources table) as SQLite, SQL dump, CSV and JSON, with a data dictionary and a commercial licence."
+            "text": "59 vintages from 26 producers in 6 CSV files plus a SQLite preview, under CC BY 4.0. It uses the same table and column names as the full snapshot but fewer columns: its vintages file has 11 of the 17 columns, and the data_sources table appears only in the SQLite preview."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I receive the data after paying?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Checkout runs on Stripe. After payment you are sent to a download page for the ZIP file, and your Stripe receipt email contains the same permanent link. The link stays valid and always serves the current edition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How often is WineDB updated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A build is scheduled every month, and a scheduled build publishes a new edition only when the data has changed. The current edition is 2026.09, whose data last changed on 27 September 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the blend sum check work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Two SQLite triggers, trg_check_blend_sum_insert and trg_check_blend_sum_update, run on every insert or update to the blend table. If the shares of one vintage would add up to more than 100.001 percent, the write is aborted."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is valuation_index_usd a market price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. It is a modelled index computed from the wine's release price and the vintage year, and no value comes from an observed sale. The data dictionary gives the formula."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where do the values come from?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No value is fetched from an external source when WineDB is built; every input is a file in the build repository. The data dictionary and the sources page state, column by column, which values are entered by hand, which are set by a formula and which are modelled."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which licence applies?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The free sample and its documentation are licensed CC BY 4.0, so you can use and adapt them with attribution. The full snapshot is sold under a commercial database licence with perpetual commercial rights."
           }
         }
       ]
@@ -215,6 +369,61 @@
                         <span class="stat-value" id="stat-tasting">236+</span>
                         <span class="stat-label">Tasting Descriptors</span>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- What the dataset is and who it is for -->
+        <section id="about" class="arch-section">
+            <div class="section-header">
+                <h2 class="section-title">What <span class="text-gradient-gold">WineDB</span> Is</h2>
+                <p class="section-subtitle">A relational fine wine dataset of producers, cuvees and vintages, built as linked tables you can query with SQL from the first download.</p>
+            </div>
+
+            <div class="glass-panel" style="padding: 2rem 2.2rem; margin-bottom: 1.8rem;">
+                <p style="margin: 0 0 1rem 0;">WineDB stores fine wine data the way a database stores it, not the way a spreadsheet does. Each producer is one row in <code class="inline-code">wineries</code>, each cuvee is one row in <code class="inline-code">wines</code>, and each wine and year is one row in <code class="inline-code">vintages</code>. Grape shares sit in <code class="inline-code">blends</code>, one row per variety and vintage, and tasting keywords sit in <code class="inline-code">tasting_profiles</code>, one row per descriptor and vintage. Appellations have their own table, and a <code class="inline-code">data_sources</code> table holds the entries that vintage and winery rows point to through a <code class="inline-code">source_id</code>.</p>
+                <p style="margin: 0 0 1rem 0;">Because the tables are normalized (third normal form), a producer's country or an appellation's parent region is stored once and joined in when you need it. You do not have to clean repeated text or split a blend string such as "78% Cabernet, 8% Merlot" before you can sum or filter it: every share is already a number in its own row, and the database refuses a blend that adds up to more than 100.001%.</p>
+                <p style="margin: 0;">The full snapshot holds 3,675 vintage records for 143 wines from 106 wineries, with 7,746 varietal blend records, 18,315 tasting descriptors, 57 appellations and 3,746 entries in <code class="inline-code">data_sources</code>. Vintage years run from 1989 to 2023. The free sample holds 59 of those vintages from 26 producers, so you can check the layout and your import code before you buy.</p>
+            </div>
+
+            <div class="table-container glass-panel" style="margin-bottom: 1.8rem;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Table</th>
+                            <th>Full snapshot ($49)</th>
+                            <th>Free sample</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Vintage records (<code>vintages</code>)</td><td>3,675</td><td>59</td></tr>
+                        <tr><td>Winery records (<code>wineries</code>)</td><td>106</td><td>26</td></tr>
+                        <tr><td>Wine (cuvee) records (<code>wines</code>)</td><td>143</td><td>27</td></tr>
+                        <tr><td>Varietal blend records (<code>blends</code>)</td><td>7,746</td><td>171</td></tr>
+                        <tr><td>Tasting descriptors (<code>tasting_profiles</code>)</td><td>18,315</td><td>236</td></tr>
+                        <tr><td>Appellation records (<code>appellations</code>)</td><td>57</td><td>27</td></tr>
+                        <tr><td>Entries in <code>data_sources</code></td><td>3,746</td><td>59 (SQLite preview only)</td></tr>
+                        <tr><td>Formats</td><td>SQLite, SQL dump, 7 CSV files, 7 JSON files</td><td>SQLite preview, 6 CSV files</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="arch-grid">
+                <div class="arch-card glass-panel">
+                    <h3>Wine app builders</h3>
+                    <p>Use it as a ready relational backend for a cellar, wine-list or catalogue prototype: producers, cuvees, vintages and varietal breakdowns with foreign keys already in place, so you can build screens and queries before you source your own data.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Data engineers</h3>
+                    <p>Load the SQLite file directly, or import the CSV or JSON exports into PostgreSQL, DuckDB, a warehouse or a dataframe. The full snapshot ships the same tables in every format. The sample uses the same table and column names but fewer columns, so code written against it needs only the extra columns added.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>SQL teachers and learners</h3>
+                    <p>The schema is a compact, real-world example of normalization: one-to-many joins from producers to wines to vintages, a many-row blend table per vintage, check constraints and triggers that you can read, query and test.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Analysts evaluating first</h3>
+                    <p>Open the free sample, read the data dictionary and run your own queries. The data dictionary says for each column how its values are made, so you can decide whether the full snapshot fits your project before paying.</p>
                 </div>
             </div>
         </section>
@@ -445,12 +654,79 @@
                 <div class="arch-card glass-panel">
                     <div class="arch-icon">⚖️</div>
                     <h3>Blend Sum Check Trigger</h3>
-                    <p>Database trigger <code>trg_check_blend_sum_insert</code> fires on every INSERT or UPDATE to <code>blends</code>. If the cumulative sum across varieties for a vintage exceeds <code>100.001%</code>, SQLite raises an immediate <code>ABORT</code>.</p>
+                    <p>Database triggers <code>trg_check_blend_sum_insert</code> and <code>trg_check_blend_sum_update</code> fire on every INSERT or UPDATE to <code>blends</code> (<code>vintage_blends</code>). If the cumulative sum across varieties for a vintage exceeds <code>100.001%</code>, SQLite raises an immediate <code>ABORT</code>.</p>
                 </div>
                 <div class="arch-card glass-panel">
                     <div class="arch-icon">📖</div>
                     <h3>Documented Fields</h3>
                     <p>Every table and column, including how its values are made, is described in the <a href="DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">data dictionary</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Field reference (from DATA_DICTIONARY.md) -->
+        <section id="fields" class="arch-section" style="padding-top: 3rem;">
+            <div class="section-header">
+                <h2 class="section-title">Main <span class="text-gradient-gold">Fields</span></h2>
+                <p class="section-subtitle">The columns most projects use, by table. The data dictionary lists every column with its type, its constraint and how its values are made.</p>
+            </div>
+
+            <div class="table-container glass-panel" style="margin-bottom: 1.4rem;">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Table</th>
+                            <th>Field</th>
+                            <th>Type</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><code>vintages</code></td><td><code>vintage_id</code></td><td>Integer</td><td>Unique row identifier; the key that blends and tasting rows point to</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>winery_name</code>, <code>wine_name</code></td><td>String</td><td>Producer and wine (cuvee) of the row</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>vintage_year</code></td><td>Integer</td><td>Vintage year</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>abv_percent</code></td><td>Float</td><td>Alcohol by volume, between 0 and 25</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>bottle_volume_ml</code></td><td>Integer</td><td>Bottle volume in ml (750 on every row)</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>aging_regime</code></td><td>String</td><td>Cask or barrel maturation, as entered</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>release_price_usd</code></td><td>Float</td><td>Release price in US dollars, as entered</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>valuation_index_usd</code></td><td>Float</td><td>A modelled index computed from the release price and the year, not an observed sale price</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>residual_sugar_g_l</code>, <code>acidity_g_l</code></td><td>Float</td><td>Residual sugar and acidity in g/L, as entered per wine (full snapshot only)</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>organic_certification</code></td><td>String</td><td>Free text entered per wine (full snapshot only)</td></tr>
+                        <tr><td><code>vintages</code></td><td><code>source_id</code>, <code>source_url</code></td><td>Integer, String</td><td>Link to the row's <code>data_sources</code> entry and the URL recorded there</td></tr>
+                        <tr><td><code>blends</code></td><td><code>variety_name</code>, <code>percent</code></td><td>String, Float</td><td>Grape variety and its share of the vintage; the shares of one vintage may not exceed 100.001</td></tr>
+                        <tr><td><code>tasting_profiles</code></td><td><code>descriptor</code></td><td>String</td><td>Tasting keyword such as black currant, graphite or vanilla</td></tr>
+                        <tr><td><code>wineries</code></td><td><code>name</code>, <code>country</code>, <code>region</code>, <code>founded_year</code></td><td>String, Integer</td><td>Producer name, country, wine region and founding year, as entered</td></tr>
+                        <tr><td><code>wines</code></td><td><code>wine_type</code>, <code>appellation_name</code></td><td>String</td><td>Style (red, white, ...) and appellation of the cuvee</td></tr>
+                        <tr><td><code>appellations</code></td><td><code>name</code>, <code>country</code>, <code>classification</code>, <code>parent_region</code></td><td>String</td><td>Appellation, its country, its class label as entered and the broader region</td></tr>
+                        <tr><td><code>data_sources</code></td><td><code>source_type</code>, <code>source_name</code>, <code>source_url_or_id</code></td><td>String</td><td>Label, name and URL or ID of each entry (a CSV file in the full snapshot, a table in the sample's SQLite preview)</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p style="max-width: 860px; margin: 0 auto; color: var(--text-muted); font-size: 0.95rem;">In the SQLite file the vintage and blend tables are named <code class="inline-code">wine_vintages</code> and <code class="inline-code">vintage_blends</code>; the CSV and JSON files use the short names above. The full <code class="inline-code">vintages</code> table has 17 columns and the sample's has 11. Read the <a href="DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">data dictionary</a> and the <a href="SOURCES.md" style="color: #d4af37; text-decoration: underline;">sources page</a> before you rely on a field: they state, column by column, which values are entered by hand, which are set by a formula and which are modelled.</p>
+        </section>
+
+        <!-- Editions & updates -->
+        <section id="updates" class="arch-section" style="padding-top: 3rem;">
+            <div class="section-header">
+                <h2 class="section-title">Editions &amp; <span class="text-gradient-gold">Updates</span></h2>
+                <p class="section-subtitle">Each published build is an edition named by year and month.</p>
+            </div>
+            <div class="arch-grid">
+                <div class="arch-card glass-panel">
+                    <h3>Current edition: 2026.09</h3>
+                    <p>The snapshot on sale is edition 2026.09. Its data last changed on 27 September 2026, when the full corpus build was published.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Monthly build</h3>
+                    <p>A build is scheduled every month. A scheduled build publishes a new edition only when the data has changed since the last one, rather than re-stamping the same data.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>One link, current edition</h3>
+                    <p>After checkout you get a permanent download page. The link stays valid and always serves the current edition, so reopening it later gives you the newest build.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Count checks</h3>
+                    <p>The build fails if the vintage, winery or data source counts differ from the numbers shown on this page, so those three counts always match the file you download.</p>
                 </div>
             </div>
         </section>
@@ -517,6 +793,48 @@
             <p class="custom-line" style="margin-top:24px;text-align:center;font-size:0.88rem;color:var(--text-muted);">Custom work (subsets, extraction pipelines, schema mapping): from $99 — <a href="#enterprise-contact" style="color:var(--color-gold);text-decoration:underline;">contact the desk</a></p>
         </section>
 
+        <!-- BEGIN:faq (mirrored in the FAQPage JSON-LD) -->
+        <section id="faq" class="arch-section" style="padding-top: 3rem;">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked <span class="text-gradient-gold">Questions</span></h2>
+            </div>
+            <div class="arch-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+                <div class="arch-card glass-panel">
+                    <h3>What does the $49 Full Dataset Snapshot include?</h3>
+                    <p>The complete relational database: 3,675 vintage records for 143 wines from 106 wineries, 7,746 varietal blend records, 18,315 tasting descriptors, 57 appellations and a 3,746-row data_sources table. It ships as a SQLite database, a SQL dump, 7 CSV files and 7 JSON files, with a data dictionary and a commercial licence.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>What is in the free sample?</h3>
+                    <p>59 vintages from 26 producers in 6 CSV files plus a SQLite preview, under CC BY 4.0. It uses the same table and column names as the full snapshot but fewer columns: its vintages file has 11 of the 17 columns, and the data_sources table appears only in the SQLite preview.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>How do I receive the data after paying?</h3>
+                    <p>Checkout runs on Stripe. After payment you are sent to a download page for the ZIP file, and your Stripe receipt email contains the same permanent link. The link stays valid and always serves the current edition.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>How often is WineDB updated?</h3>
+                    <p>A build is scheduled every month, and a scheduled build publishes a new edition only when the data has changed. The current edition is 2026.09, whose data last changed on 27 September 2026.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>How does the blend sum check work?</h3>
+                    <p>Two SQLite triggers, trg_check_blend_sum_insert and trg_check_blend_sum_update, run on every insert or update to the blend table. If the shares of one vintage would add up to more than 100.001 percent, the write is aborted.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Is valuation_index_usd a market price?</h3>
+                    <p>No. It is a modelled index computed from the wine's release price and the vintage year, and no value comes from an observed sale. The data dictionary gives the formula.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Where do the values come from?</h3>
+                    <p>No value is fetched from an external source when WineDB is built; every input is a file in the build repository. The data dictionary and the sources page state, column by column, which values are entered by hand, which are set by a formula and which are modelled.</p>
+                </div>
+                <div class="arch-card glass-panel">
+                    <h3>Which licence applies?</h3>
+                    <p>The free sample and its documentation are licensed CC BY 4.0, so you can use and adapt them with attribution. The full snapshot is sold under a commercial database licence with perpetual commercial rights.</p>
+                </div>
+            </div>
+        </section>
+        <!-- END:faq -->
+
         <!-- On-Page Enterprise Scope Request Form & Contact Section -->
         <section id="enterprise-contact" class="arch-section" style="padding-top: 3rem; max-width: 860px; margin: 0 auto 4rem auto;">
             <div class="glass-panel" style="padding: 2.5rem; border-radius: 24px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
@@ -577,7 +895,7 @@
                     </div>
 
                     <div id="page-form-success-box" class="form-success-alert" style="display: none; margin-bottom: 1.5rem;">
-                        <h4 style="margin: 0 0 0.5rem 0; color: #fff;">🎉 Custom Scope Logged!</h4>
+                        <h3 style="margin: 0 0 0.5rem 0; color: #fff; font-size: 1rem;">🎉 Custom Scope Logged!</h3>
                         <p style="margin: 0; font-size: 0.88rem;">Our engineering desk (<code>winedb@dataengineered.io</code>) has received your enterprise scope specs. We will review your requirements and send a tailored extraction quote directly to your inbox (<strong id="page-sent-email-display" style="color: #d4af37;"></strong>) within 4 business hours.</p>
                         <div style="margin-top: 1rem;">
                             <a id="page-fallback-mailto-btn" href="#" class="btn btn-secondary" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Copy the request to send by email</a>
@@ -748,6 +1066,6 @@
       "retry": "Retry sending →"
     }
     </script>
-    <script src="app.js?v=2.1.7"></script>
+    <script src="app.js?v=2.1.8"></script>
 </body>
 </html>

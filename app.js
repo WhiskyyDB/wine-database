@@ -528,7 +528,7 @@ async function handleEnterpriseSubmit(event) {
     const successBox = document.getElementById(`${prefix}form-success-box`) || document.getElementById("form-success-box");
     if (successBox) {
         if (!delivered) {
-            const heading = successBox.querySelector("h4");
+            const heading = successBox.querySelector("h3, h4");
             const para = successBox.querySelector("p");
             if (heading) heading.textContent = I18N.notSentTitle;
             if (para) para.innerHTML = escapeHtml(I18N.notSentBefore) + " <code>winedb@dataengineered.io</code>" + escapeHtml(I18N.notSentAfter);

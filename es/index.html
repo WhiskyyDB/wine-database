@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>WineDB — base de datos de vinos finos con 3.675 registros de añadas</title>
-<meta content="Descarga 3.675 registros de añadas de vinos finos en SQLite o 7 CSV normalizados: bodegas, vinos, añadas, ensamblajes varietales, perfiles de cata y denominaciones. Muestra gratuita de 59 añadas." name="description"/>
+<title>WineDB — base de datos de vinos finos, 3.675 añadas</title>
+<meta content="3.675 registros de añadas de vinos finos en SQLite, SQL, CSV y JSON: bodegas, vinos, mezclas, cata y denominaciones. Muestra gratuita de 59 añadas." name="description"/>
 <meta content="WineDB Initiative" name="author"/>
 <meta content="index, follow" name="robots"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
@@ -25,11 +25,12 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/site.webmanifest" rel="manifest"/>
 <meta content="#1a0b12" name="theme-color"/>
 <!-- Open Graph / Social -->
-<meta content="WineDB — base de datos de vinos finos con 3.675 registros de añadas" property="og:title"/>
+<meta content="WineDB — base de datos de vinos finos, 3.675 añadas" property="og:title"/>
 <meta content="3.675 registros de añadas de vinos finos con ensamblajes varietales y descriptores de cata. SQLite + 7 CSV normalizados. Muestra gratuita de 59 añadas." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://winedb.dataengineered.io/es/" property="og:url"/>
@@ -40,22 +41,123 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "WineDB — base de datos relacional de vinos finos y variedades por añada",
-  "description": "Muestra gratuita CC BY 4.0 de WineDB, una base de datos relacional de vinos finos en tercera forma normal (3NF): bodegas, vinos, añadas (grado alcohólico, volumen de botella, crianza, precio de lanzamiento), porcentajes de ensamblaje varietal, descriptores de cata y denominaciones.",
+  "description": "WineDB es una base de datos relacional de vinos finos en tercera forma normal (3NF): 3.675 registros de añadas de 143 vinos de 106 bodegas, con 7.746 registros de mezclas varietales, 18.315 descriptores de cata, 57 denominaciones y una tabla data_sources de 3.746 filas. El snapshot completo se entrega como SQLite, volcado SQL, CSV y JSON con un diccionario de datos y una licencia comercial; hay una muestra gratuita de 59 añadas en CSV y como vista previa SQLite con licencia CC BY 4.0.",
   "url": "https://winedb.dataengineered.io/es/",
+  "sameAs": [
+    "https://www.kaggle.com/datasets/dataengineered/winedb-fine-wines-and-vintages",
+    "https://huggingface.co/datasets/Ichlibitiche/winedb-fine-wines-and-vintages",
+    "https://winedb.dataengineered.io/"
+  ],
   "creator": {
     "@type": "Organization",
-    "name": "WineDB Initiative",
-    "url": "https://winedb.dataengineered.io/es/"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "isAccessibleForFree": true,
-  "variableMeasured": [
-    "alcohol by volume percentage",
-    "bottle volume in milliliters",
-    "varietal composition blend percentages"
+  "dateModified": "2026-09-27",
+  "version": "2026.09",
+  "keywords": [
+    "base de datos de vinos finos",
+    "añadas de vino",
+    "mezclas varietales",
+    "variedades de uva",
+    "descriptores de cata",
+    "denominaciones",
+    "bodegas",
+    "SQLite",
+    "base de datos relacional",
+    "3NF"
   ],
-  "inLanguage": "es",
-  "sameAs": "https://winedb.dataengineered.io/"
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "vintage_year",
+      "description": "Año de la añada de la fila del vino"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "abv_percent",
+      "description": "Grado alcohólico en volumen, en porcentaje"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "bottle_volume_ml",
+      "description": "Volumen de la botella en mililitros"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "aging_regime",
+      "description": "Crianza en barrica o tonel, tal como se introdujo"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "release_price_usd",
+      "description": "Precio de salida en dólares estadounidenses, tal como se introdujo"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "valuation_index_usd",
+      "description": "Índice de valoración modelado en dólares estadounidenses, calculado a partir del precio de salida y del año; no es un precio de venta observado"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "residual_sugar_g_l",
+      "description": "Azúcar residual en gramos por litro, tal como se introdujo por vino"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "acidity_g_l",
+      "description": "Acidez en gramos por litro, tal como se introdujo por vino"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "variety_name",
+      "description": "Variedad de uva de una fila de mezcla"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "percent",
+      "description": "Proporción de la variedad de uva en la mezcla de la añada"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "descriptor",
+      "description": "Palabra clave de cata de la añada"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "classification",
+      "description": "Clase de la denominación, tal como se introdujo"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Muestra gratuita de WineDB: CSV de añadas",
+      "contentUrl": "https://winedb.dataengineered.io/samples/vintages.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Muestra gratuita de WineDB: vista previa SQLite",
+      "contentUrl": "https://winedb.dataengineered.io/samples/winedb.sqlite",
+      "encodingFormat": "application/vnd.sqlite3"
+    }
+  ],
+  "isAccessibleForFree": false,
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/bJe8wQf3GdrobDZ0A038407?client_reference_id=winedb_es_home"
+  },
+  "inLanguage": "es"
 }
 </script>
 <!-- JSON-LD Structured Data: FAQPage -->
@@ -66,18 +168,66 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "¿Por qué WineDB impone restricciones de suma del ensamblaje a nivel de base de datos?",
+      "name": "¿Qué incluye el Full Dataset Snapshot de $49?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A diferencia de las hojas de cálculo planas, donde los ensamblajes varietales a menudo suman imposibilidades matemáticas como 105%, WineDB aplica un trigger de SQLite (`trg_check_blend_sum_insert`) que verifica que el porcentaje total del ensamblaje varietal de cualquier añada nunca supere 100,001% (`ABORT`)."
+        "text": "La base de datos relacional completa: 3.675 registros de añadas de 143 vinos de 106 bodegas, 7.746 registros de mezclas varietales, 18.315 descriptores de cata, 57 denominaciones y una tabla data_sources de 3.746 filas. Se entrega como base de datos SQLite, volcado SQL, 7 archivos CSV y 7 archivos JSON, con un diccionario de datos y una licencia comercial."
       }
     },
     {
       "@type": "Question",
-      "name": "¿Qué incluye la muestra gratuita frente al Full Dataset Snapshot de $49?",
+      "name": "¿Qué contiene la muestra gratuita?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "La muestra gratuita (`samples/`) incluye 59 añadas de muestra en 6 tablas CSV (más una vista previa en SQLite) ($0 / CC BY 4.0). El Full Dataset Snapshot de $49 contiene la base de datos relacional completa (3.675 registros de añadas, 106 registros de bodegas, 143 vinos, 57 denominaciones y una tabla data_sources de 3.746 filas) en SQLite, volcado SQL, CSV y JSON, con diccionario de datos y licencia comercial."
+        "text": "59 añadas de 26 productores en 6 archivos CSV más una vista previa SQLite, con licencia CC BY 4.0. Usa los mismos nombres de tablas y columnas que el snapshot completo pero menos columnas: su archivo de añadas tiene 11 de las 17 columnas, y la tabla data_sources solo aparece en la vista previa SQLite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo recibo los datos después de pagar?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "El pago se realiza en Stripe. Después del pago se te envía a una página de descarga del archivo ZIP, y el correo de recibo de Stripe contiene el mismo enlace permanente. El enlace sigue siendo válido y siempre entrega la edición actual."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué frecuencia se actualiza WineDB?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hay una construcción programada cada mes, y una construcción programada solo publica una nueva edición cuando los datos han cambiado. La edición actual es la 2026.09, cuyos datos cambiaron por última vez el 27 de septiembre de 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo funciona la comprobación de la suma de la mezcla?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dos triggers de SQLite, trg_check_blend_sum_insert y trg_check_blend_sum_update, se ejecutan en cada inserción o actualización de la tabla de mezclas. Si las proporciones de una añada sumaran más de 100.001 por ciento, la escritura se cancela."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Es valuation_index_usd un precio de mercado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Es un índice modelado que se calcula a partir del precio de salida del vino y del año de la añada, y ningún valor procede de una venta observada. El diccionario de datos da la fórmula."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿De dónde proceden los valores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ningún valor se obtiene de una fuente externa cuando se construye WineDB; cada entrada es un archivo del repositorio de construcción. El diccionario de datos y la página de fuentes indican, columna por columna, qué valores se introducen a mano, cuáles se fijan mediante una fórmula y cuáles son modelados."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Qué licencia se aplica?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La muestra gratuita y su documentación tienen licencia CC BY 4.0, así que puedes usarlas y adaptarlas citando la fuente. El snapshot completo se vende con una licencia comercial de base de datos con derechos comerciales perpetuos."
       }
     }
   ],
@@ -306,6 +456,57 @@
 </div>
 </div>
 </section>
+<!-- What the dataset is and who it is for -->
+<section class="arch-section" id="about">
+<div class="section-header">
+<h2 class="section-title">Qué es <span class="text-gradient-gold">WineDB</span></h2>
+<p class="section-subtitle">Un conjunto de datos relacional de vinos finos con productores, cuvées y añadas, construido como tablas enlazadas que puedes consultar con SQL desde la primera descarga.</p>
+</div>
+<div class="glass-panel" style="padding: 2rem 2.2rem; margin-bottom: 1.8rem;">
+<p style="margin: 0 0 1rem 0;">WineDB guarda los datos de vinos finos como lo hace una base de datos, no como una hoja de cálculo. Cada productor es una fila en <code class="inline-code">wineries</code>, cada cuvée es una fila en <code class="inline-code">wines</code> y cada vino y añada es una fila en <code class="inline-code">vintages</code>. Las proporciones de uva están en <code class="inline-code">blends</code>, una fila por variedad y añada, y las palabras clave de cata están en <code class="inline-code">tasting_profiles</code>, una fila por descriptor y añada. Las denominaciones tienen su propia tabla, y una tabla <code class="inline-code">data_sources</code> contiene las entradas a las que apuntan las filas de añadas y bodegas mediante un <code class="inline-code">source_id</code>.</p>
+<p style="margin: 0 0 1rem 0;">Como las tablas están normalizadas (tercera forma normal), el país de un productor o la región principal de una denominación se guardan una sola vez y se unen cuando los necesitas. No tienes que limpiar texto repetido ni dividir una cadena de mezcla como "78% Cabernet, 8% Merlot" antes de poder sumarla o filtrarla: cada proporción ya es un número en su propia fila, y la base de datos rechaza una mezcla que sume más de 100,001%.</p>
+<p style="margin: 0;">El snapshot completo contiene 3.675 registros de añadas de 143 vinos de 106 bodegas, con 7.746 registros de mezclas varietales, 18.315 descriptores de cata, 57 denominaciones y 3.746 entradas en <code class="inline-code">data_sources</code>. Los años de añada van de 1989 a 2023. La muestra gratuita contiene 59 de esas añadas de 26 productores, para que puedas comprobar la estructura y tu código de importación antes de comprar.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.8rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Tabla</th>
+<th>Snapshot completo ($49)</th>
+<th>Muestra gratuita</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Registros de añadas (<code>vintages</code>)</td><td>3.675</td><td>59</td></tr>
+<tr><td>Registros de bodegas (<code>wineries</code>)</td><td>106</td><td>26</td></tr>
+<tr><td>Registros de vinos (cuvées) (<code>wines</code>)</td><td>143</td><td>27</td></tr>
+<tr><td>Registros de mezclas varietales (<code>blends</code>)</td><td>7.746</td><td>171</td></tr>
+<tr><td>Descriptores de cata (<code>tasting_profiles</code>)</td><td>18.315</td><td>236</td></tr>
+<tr><td>Registros de denominaciones (<code>appellations</code>)</td><td>57</td><td>27</td></tr>
+<tr><td>Entradas en <code>data_sources</code></td><td>3.746</td><td>59 (solo en la vista previa SQLite)</td></tr>
+<tr><td>Formatos</td><td>SQLite, volcado SQL, 7 archivos CSV, 7 archivos JSON</td><td>Vista previa SQLite, 6 archivos CSV</td></tr>
+</tbody>
+</table>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Desarrolladores de apps de vino</h3>
+<p>Úsalo como backend relacional listo para un prototipo de bodega personal, carta de vinos o catálogo: productores, cuvées, añadas y composición varietal con las claves foráneas ya definidas, para que puedas crear pantallas y consultas antes de conseguir tus propios datos.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Ingenieros de datos</h3>
+<p>Carga directamente el archivo SQLite, o importa las exportaciones CSV o JSON en PostgreSQL, DuckDB, un almacén de datos o un dataframe. El snapshot completo entrega las mismas tablas en todos los formatos. La muestra usa los mismos nombres de tablas y columnas pero menos columnas, así que al código escrito para ella solo hay que añadirle las columnas adicionales.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Profesores y estudiantes de SQL</h3>
+<p>El esquema es un ejemplo compacto y real de normalización: uniones de uno a muchos de productores a vinos y a añadas, una tabla de mezclas con varias filas por añada, y restricciones de comprobación y triggers que puedes leer, consultar y probar.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Analistas que evalúan primero</h3>
+<p>Abre la muestra gratuita, lee el diccionario de datos y ejecuta tus propias consultas. El diccionario de datos indica para cada columna cómo se generan sus valores, para que puedas decidir si el snapshot completo encaja en tu proyecto antes de pagar.</p>
+</div>
+</div>
+</section>
 <!-- Interactive Sommelier Explorer -->
 <section class="explorer-section" id="explorer">
 <div class="section-header">
@@ -519,12 +720,76 @@
 <div class="arch-card glass-panel">
 <div class="arch-icon">⚖️</div>
 <h3>Trigger de verificación de la suma del ensamblaje</h3>
-<p>El trigger de base de datos <code>trg_check_blend_sum_insert</code> se ejecuta en cada INSERT o UPDATE sobre <code>blends</code>. Si la suma acumulada de las variedades de una añada supera <code>100.001%</code>, SQLite lanza de inmediato un <code>ABORT</code>.</p>
+<p>Los triggers de base de datos <code>trg_check_blend_sum_insert</code> y <code>trg_check_blend_sum_update</code> se activan en cada INSERT o UPDATE de <code>blends</code> (<code>vintage_blends</code>). Si la suma acumulada de las variedades de una añada supera <code>100.001%</code>, SQLite lanza de inmediato un <code>ABORT</code>.</p>
 </div>
 <div class="arch-card glass-panel">
 <div class="arch-icon">📖</div>
 <h3>Campos documentados</h3>
 <p>Cada tabla y columna, incluido cómo se obtienen sus valores, se describe en el <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">diccionario de datos</a>.</p>
+</div>
+</div>
+</section>
+<!-- Field reference (from DATA_DICTIONARY.md) -->
+<section class="arch-section" id="fields" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Campos <span class="text-gradient-gold">principales</span></h2>
+<p class="section-subtitle">Las columnas que más usan los proyectos, por tabla. El diccionario de datos enumera cada columna con su tipo, su restricción y cómo se generan sus valores.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.4rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Tabla</th>
+<th>Campo</th>
+<th>Tipo</th>
+<th>Descripción</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>vintages</code></td><td><code>vintage_id</code></td><td>Entero</td><td>Identificador único de la fila; la clave a la que apuntan las filas de mezclas y de cata</td></tr>
+<tr><td><code>vintages</code></td><td><code>winery_name</code>, <code>wine_name</code></td><td>Cadena</td><td>Productor y vino (cuvée) de la fila</td></tr>
+<tr><td><code>vintages</code></td><td><code>vintage_year</code></td><td>Entero</td><td>Año de la añada</td></tr>
+<tr><td><code>vintages</code></td><td><code>abv_percent</code></td><td>Decimal</td><td>Grado alcohólico en volumen, entre 0 y 25</td></tr>
+<tr><td><code>vintages</code></td><td><code>bottle_volume_ml</code></td><td>Entero</td><td>Volumen de la botella en ml (750 en todas las filas)</td></tr>
+<tr><td><code>vintages</code></td><td><code>aging_regime</code></td><td>Cadena</td><td>Crianza en barrica o tonel, tal como se introdujo</td></tr>
+<tr><td><code>vintages</code></td><td><code>release_price_usd</code></td><td>Decimal</td><td>Precio de salida en dólares estadounidenses, tal como se introdujo</td></tr>
+<tr><td><code>vintages</code></td><td><code>valuation_index_usd</code></td><td>Decimal</td><td>Un índice modelado que se calcula a partir del precio de salida y del año, no un precio de venta observado</td></tr>
+<tr><td><code>vintages</code></td><td><code>residual_sugar_g_l</code>, <code>acidity_g_l</code></td><td>Decimal</td><td>Azúcar residual y acidez en g/L, tal como se introdujeron por vino (solo en el snapshot completo)</td></tr>
+<tr><td><code>vintages</code></td><td><code>organic_certification</code></td><td>Cadena</td><td>Texto libre introducido por vino (solo en el snapshot completo)</td></tr>
+<tr><td><code>vintages</code></td><td><code>source_id</code>, <code>source_url</code></td><td>Entero, cadena</td><td>Enlace a la entrada de <code>data_sources</code> de la fila y la URL registrada allí</td></tr>
+<tr><td><code>blends</code></td><td><code>variety_name</code>, <code>percent</code></td><td>Cadena, decimal</td><td>Variedad de uva y su proporción en la añada; las proporciones de una añada no pueden superar 100.001</td></tr>
+<tr><td><code>tasting_profiles</code></td><td><code>descriptor</code></td><td>Cadena</td><td>Palabra clave de cata, como grosella negra, grafito o vainilla</td></tr>
+<tr><td><code>wineries</code></td><td><code>name</code>, <code>country</code>, <code>region</code>, <code>founded_year</code></td><td>Cadena, entero</td><td>Nombre del productor, país, región vinícola y año de fundación, tal como se introdujeron</td></tr>
+<tr><td><code>wines</code></td><td><code>wine_type</code>, <code>appellation_name</code></td><td>Cadena</td><td>Estilo (tinto, blanco, ...) y denominación de la cuvée</td></tr>
+<tr><td><code>appellations</code></td><td><code>name</code>, <code>country</code>, <code>classification</code>, <code>parent_region</code></td><td>Cadena</td><td>Denominación, su país, su clase tal como se introdujo y la región más amplia</td></tr>
+<tr><td><code>data_sources</code></td><td><code>source_type</code>, <code>source_name</code>, <code>source_url_or_id</code></td><td>Cadena</td><td>Etiqueta, nombre y URL o ID de cada entrada (un archivo CSV en el snapshot completo, una tabla en la vista previa SQLite de la muestra)</td></tr>
+</tbody>
+</table>
+</div>
+<p style="max-width: 860px; margin: 0 auto; color: var(--text-muted); font-size: 0.95rem;">En el archivo SQLite, las tablas de añadas y de mezclas se llaman <code class="inline-code">wine_vintages</code> y <code class="inline-code">vintage_blends</code>; los archivos CSV y JSON usan los nombres cortos de arriba. La tabla <code class="inline-code">vintages</code> completa tiene 17 columnas y la de la muestra, 11. Lee el <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">diccionario de datos</a> y la <a href="/SOURCES.md" style="color: #d4af37; text-decoration: underline;">página de fuentes</a> antes de fiarte de un campo: indican, columna por columna, qué valores se introducen a mano, cuáles se fijan mediante una fórmula y cuáles son modelados.</p>
+</section>
+<!-- Editions & updates -->
+<section class="arch-section" id="updates" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Ediciones y <span class="text-gradient-gold">actualizaciones</span></h2>
+<p class="section-subtitle">Cada construcción publicada es una edición nombrada por año y mes.</p>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Edición actual: 2026.09</h3>
+<p>El snapshot a la venta es la edición 2026.09. Sus datos cambiaron por última vez el 27 de septiembre de 2026, cuando se publicó la construcción del corpus completo.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Construcción mensual</h3>
+<p>Hay una construcción programada cada mes. Una construcción programada solo publica una nueva edición cuando los datos han cambiado desde la anterior, en lugar de volver a fechar los mismos datos.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Un enlace, la edición actual</h3>
+<p>Tras el pago obtienes una página de descarga permanente. El enlace sigue siendo válido y siempre entrega la edición actual, así que si lo vuelves a abrir más adelante obtienes la construcción más reciente.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Comprobación de recuentos</h3>
+<p>La construcción falla si los recuentos de añadas, bodegas o fuentes de datos difieren de las cifras que aparecen en esta página, así que esos tres recuentos siempre coinciden con el archivo que descargas.</p>
 </div>
 </div>
 </section>
@@ -586,6 +851,47 @@
 </div>
 <p class="custom-line" style="margin-top:24px;text-align:center;font-size:0.88rem;color:var(--text-muted);">Trabajo a medida (subconjuntos, pipelines de extracción, mapeo de esquemas): desde $99 — <a href="#enterprise-contact" style="color:var(--color-gold);text-decoration:underline;">contacta con el equipo</a></p>
 </section>
+<!-- BEGIN:faq (mirrored in the FAQPage JSON-LD) -->
+<section class="arch-section" id="faq" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Preguntas <span class="text-gradient-gold">frecuentes</span></h2>
+</div>
+<div class="arch-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+<div class="arch-card glass-panel">
+<h3>¿Qué incluye el Full Dataset Snapshot de $49?</h3>
+<p>La base de datos relacional completa: 3.675 registros de añadas de 143 vinos de 106 bodegas, 7.746 registros de mezclas varietales, 18.315 descriptores de cata, 57 denominaciones y una tabla data_sources de 3.746 filas. Se entrega como base de datos SQLite, volcado SQL, 7 archivos CSV y 7 archivos JSON, con un diccionario de datos y una licencia comercial.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Qué contiene la muestra gratuita?</h3>
+<p>59 añadas de 26 productores en 6 archivos CSV más una vista previa SQLite, con licencia CC BY 4.0. Usa los mismos nombres de tablas y columnas que el snapshot completo pero menos columnas: su archivo de añadas tiene 11 de las 17 columnas, y la tabla data_sources solo aparece en la vista previa SQLite.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Cómo recibo los datos después de pagar?</h3>
+<p>El pago se realiza en Stripe. Después del pago se te envía a una página de descarga del archivo ZIP, y el correo de recibo de Stripe contiene el mismo enlace permanente. El enlace sigue siendo válido y siempre entrega la edición actual.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Con qué frecuencia se actualiza WineDB?</h3>
+<p>Hay una construcción programada cada mes, y una construcción programada solo publica una nueva edición cuando los datos han cambiado. La edición actual es la 2026.09, cuyos datos cambiaron por última vez el 27 de septiembre de 2026.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Cómo funciona la comprobación de la suma de la mezcla?</h3>
+<p>Dos triggers de SQLite, trg_check_blend_sum_insert y trg_check_blend_sum_update, se ejecutan en cada inserción o actualización de la tabla de mezclas. Si las proporciones de una añada sumaran más de 100.001 por ciento, la escritura se cancela.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Es valuation_index_usd un precio de mercado?</h3>
+<p>No. Es un índice modelado que se calcula a partir del precio de salida del vino y del año de la añada, y ningún valor procede de una venta observada. El diccionario de datos da la fórmula.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿De dónde proceden los valores?</h3>
+<p>Ningún valor se obtiene de una fuente externa cuando se construye WineDB; cada entrada es un archivo del repositorio de construcción. El diccionario de datos y la página de fuentes indican, columna por columna, qué valores se introducen a mano, cuáles se fijan mediante una fórmula y cuáles son modelados.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>¿Qué licencia se aplica?</h3>
+<p>La muestra gratuita y su documentación tienen licencia CC BY 4.0, así que puedes usarlas y adaptarlas citando la fuente. El snapshot completo se vende con una licencia comercial de base de datos con derechos comerciales perpetuos.</p>
+</div>
+</div>
+</section>
+<!-- END:faq -->
 <!-- On-Page Enterprise Scope Request Form & Contact Section -->
 <section class="arch-section" id="enterprise-contact" style="padding-top: 3rem; max-width: 860px; margin: 0 auto 4rem auto;">
 <div class="glass-panel" style="padding: 2.5rem; border-radius: 24px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
@@ -641,7 +947,7 @@
 <textarea class="form-textarea" id="page-req-scope" placeholder="Describe exactamente la cobertura que necesitas (p. ej., 'Necesitamos precios históricos de 10 años y porcentajes de ensamblaje de todos los Grands Crus Classés de Pauillac y Margaux, actualizados a diario mediante un webhook de Apify...')" required="" style="min-height: 120px;"></textarea>
 </div>
 <div class="form-success-alert" id="page-form-success-box" style="display: none; margin-bottom: 1.5rem;">
-<h4 style="margin: 0 0 0.5rem 0; color: #fff;">🎉 ¡Alcance personalizado registrado!</h4>
+<h3 style="margin: 0 0 0.5rem 0; color: #fff; font-size: 1rem;">🎉 ¡Alcance personalizado registrado!</h3>
 <p style="margin: 0; font-size: 0.88rem;">Nuestro equipo de ingeniería (<code>winedb@dataengineered.io</code>) ha recibido las especificaciones de tu alcance Enterprise. Revisaremos tus requisitos y enviaremos un presupuesto de extracción a medida directamente a tu bandeja de entrada (<strong id="page-sent-email-display" style="color: #d4af37;"></strong>) en un plazo de 4 horas hábiles.</p>
 <div style="margin-top: 1rem;">
 <a class="btn btn-secondary" href="#" id="page-fallback-mailto-btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Copiar la solicitud para enviarla por correo</a>
@@ -798,6 +1104,6 @@
   "retry": "Reintentar el envío →"
 }
 </script>
-<script src="/app.js?v=2.1.7"></script>
+<script src="/app.js?v=2.1.8"></script>
 </body>
 </html>

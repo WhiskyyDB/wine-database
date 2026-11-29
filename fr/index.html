@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>WineDB — base de données de grands vins, 3 675 fiches de millésimes</title>
-<meta content="Téléchargez 3 675 fiches de millésimes de grands vins en SQLite ou en 7 CSV normalisés : domaines, vins, millésimes, assemblages, profils de dégustation et appellations. Échantillon gratuit de 59 millésimes." name="description"/>
+<title>WineDB — base de données de grands vins, 3 675 millésimes</title>
+<meta content="3 675 millésimes de grands vins en SQLite, SQL, CSV et JSON : domaines, vins, assemblages, dégustation, appellations. Échantillon gratuit de 59 millésimes." name="description"/>
 <meta content="WineDB Initiative" name="author"/>
 <meta content="index, follow" name="robots"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
@@ -25,11 +25,12 @@
 <meta property="og:locale:alternate" content="de_DE">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/site.webmanifest" rel="manifest"/>
 <meta content="#1a0b12" name="theme-color"/>
 <!-- Open Graph / Social -->
-<meta content="WineDB — base de données de grands vins, 3 675 fiches de millésimes" property="og:title"/>
+<meta content="WineDB — base de données de grands vins, 3 675 millésimes" property="og:title"/>
 <meta content="3 675 fiches de millésimes de grands vins avec assemblages et descripteurs de dégustation. SQLite + 7 CSV normalisés. Échantillon gratuit de 59 millésimes." property="og:description"/>
 <meta content="website" property="og:type"/>
 <meta content="https://winedb.dataengineered.io/fr/" property="og:url"/>
@@ -40,22 +41,123 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "WineDB — base de données relationnelle des grands vins & assemblages par millésime",
-  "description": "Échantillon gratuit CC BY 4.0 de WineDB, base de données relationnelle de grands vins en troisième forme normale (3NF) : domaines, vins, millésimes (titre alcoométrique, volume de bouteille, élevage, prix de sortie), pourcentages d’assemblage, descripteurs de dégustation et appellations.",
+  "description": "WineDB est une base de données relationnelle de grands vins en troisième forme normale (3NF) : 3 675 enregistrements de millésimes pour 143 vins de 106 domaines, avec 7 746 enregistrements d’assemblages, 18 315 descripteurs de dégustation, 57 appellations et une table data_sources de 3 746 lignes. Le snapshot complet est fourni en SQLite, dump SQL, CSV et JSON avec un dictionnaire de données et une licence commerciale ; un échantillon gratuit de 59 millésimes est disponible en CSV et en aperçu SQLite sous licence CC BY 4.0.",
   "url": "https://winedb.dataengineered.io/fr/",
+  "sameAs": [
+    "https://www.kaggle.com/datasets/dataengineered/winedb-fine-wines-and-vintages",
+    "https://huggingface.co/datasets/Ichlibitiche/winedb-fine-wines-and-vintages",
+    "https://winedb.dataengineered.io/"
+  ],
   "creator": {
     "@type": "Organization",
-    "name": "WineDB Initiative",
-    "url": "https://winedb.dataengineered.io/fr/"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "isAccessibleForFree": true,
-  "variableMeasured": [
-    "alcohol by volume percentage",
-    "bottle volume in milliliters",
-    "varietal composition blend percentages"
+  "dateModified": "2026-09-27",
+  "version": "2026.09",
+  "keywords": [
+    "base de données de grands vins",
+    "millésimes de vin",
+    "assemblages de cépages",
+    "cépages",
+    "descripteurs de dégustation",
+    "appellations",
+    "domaines viticoles",
+    "SQLite",
+    "base de données relationnelle",
+    "3NF"
   ],
-  "inLanguage": "fr",
-  "sameAs": "https://winedb.dataengineered.io/"
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "vintage_year",
+      "description": "Millésime de la ligne du vin"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "abv_percent",
+      "description": "Titre alcoométrique volumique en pourcentage"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "bottle_volume_ml",
+      "description": "Volume de la bouteille en millilitres"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "aging_regime",
+      "description": "Élevage en fût ou en barrique, tel que saisi"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "release_price_usd",
+      "description": "Prix de sortie en dollars américains, tel que saisi"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "valuation_index_usd",
+      "description": "Indice de valorisation modélisé en dollars américains, calculé à partir du prix de sortie et de l’année ; ce n’est pas un prix de vente observé"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "residual_sugar_g_l",
+      "description": "Sucre résiduel en grammes par litre, saisi par vin"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "acidity_g_l",
+      "description": "Acidité en grammes par litre, saisie par vin"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "variety_name",
+      "description": "Cépage d’une ligne d’assemblage"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "percent",
+      "description": "Part du cépage dans l’assemblage du millésime"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "descriptor",
+      "description": "Mot-clé de dégustation du millésime"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "classification",
+      "description": "Classe de l’appellation, telle que saisie"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Échantillon gratuit de WineDB : CSV des millésimes",
+      "contentUrl": "https://winedb.dataengineered.io/samples/vintages.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Échantillon gratuit de WineDB : aperçu SQLite",
+      "contentUrl": "https://winedb.dataengineered.io/samples/winedb.sqlite",
+      "encodingFormat": "application/vnd.sqlite3"
+    }
+  ],
+  "isAccessibleForFree": false,
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/bJe8wQf3GdrobDZ0A038407?client_reference_id=winedb_fr_home"
+  },
+  "inLanguage": "fr"
 }
 </script>
 <!-- JSON-LD Structured Data: FAQPage -->
@@ -66,18 +168,66 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Pourquoi WineDB impose-t-il des contraintes de somme d’assemblage au niveau de la base de données ?",
+      "name": "Que contient le Full Dataset Snapshot à $49 ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Contrairement aux tableurs plats où les assemblages atteignent souvent des totaux mathématiquement impossibles comme 105%, WineDB applique un trigger SQLite (`trg_check_blend_sum_insert`) qui vérifie que le pourcentage total d’assemblage d’un millésime ne dépasse jamais 100,001% (`ABORT`)."
+        "text": "La base de données relationnelle complète : 3 675 enregistrements de millésimes pour 143 vins de 106 domaines, 7 746 enregistrements d’assemblages, 18 315 descripteurs de dégustation, 57 appellations et une table data_sources de 3 746 lignes. Elle est fournie sous forme de base SQLite, de dump SQL, de 7 fichiers CSV et de 7 fichiers JSON, avec un dictionnaire de données et une licence commerciale."
       }
     },
     {
       "@type": "Question",
-      "name": "Que contient l’échantillon gratuit par rapport au Full Dataset Snapshot à $49 ?",
+      "name": "Que contient l’échantillon gratuit ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "L’échantillon gratuit (`samples/`) comprend 59 millésimes d’exemple répartis dans 6 tables CSV (plus un aperçu SQLite) ($0 / CC BY 4.0). Le Full Dataset Snapshot à $49 contient la base de données relationnelle complète (3 675 fiches de millésimes, 106 fiches de domaines, 143 vins, 57 appellations et une table data_sources de 3 746 lignes) en SQLite, dump SQL, CSV et JSON, avec un dictionnaire de données et une licence commerciale."
+        "text": "59 millésimes de 26 producteurs dans 6 fichiers CSV, plus un aperçu SQLite, sous licence CC BY 4.0. Il utilise les mêmes noms de tables et de colonnes que le snapshot complet mais moins de colonnes : son fichier des millésimes compte 11 des 17 colonnes, et la table data_sources n’apparaît que dans l’aperçu SQLite."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment est-ce que je reçois les données après le paiement ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Le paiement se fait sur Stripe. Après le paiement, vous êtes redirigé vers une page de téléchargement du fichier ZIP, et l’e-mail de reçu Stripe contient le même lien permanent. Le lien reste valide et fournit toujours l’édition actuelle."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "À quelle fréquence WineDB est-il mis à jour ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Une construction est programmée chaque mois, et une construction programmée ne publie une nouvelle édition que si les données ont changé. L’édition actuelle est la 2026.09, dont les données ont changé pour la dernière fois le 27 septembre 2026."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Comment fonctionne le contrôle de la somme de l’assemblage ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Deux triggers SQLite, trg_check_blend_sum_insert et trg_check_blend_sum_update, s’exécutent à chaque insertion ou mise à jour de la table des assemblages. Si les parts d’un millésime totalisaient plus de 100.001 pour cent, l’écriture est annulée."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "valuation_index_usd est-il un prix de marché ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. C’est un indice modélisé, calculé à partir du prix de sortie du vin et de l’année du millésime, et aucune valeur ne provient d’une vente observée. Le dictionnaire de données donne la formule."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "D’où viennent les valeurs ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Aucune valeur n’est récupérée d’une source externe lors de la construction de WineDB ; chaque entrée est un fichier du dépôt de construction. Le dictionnaire de données et la page des sources indiquent, colonne par colonne, quelles valeurs sont saisies à la main, lesquelles sont fixées par une formule et lesquelles sont modélisées."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle licence s’applique ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "L’échantillon gratuit et sa documentation sont sous licence CC BY 4.0 : vous pouvez donc les utiliser et les adapter en citant la source. Le snapshot complet est vendu sous une licence commerciale de base de données avec des droits commerciaux perpétuels."
       }
     }
   ],
@@ -306,6 +456,57 @@
 </div>
 </div>
 </section>
+<!-- What the dataset is and who it is for -->
+<section class="arch-section" id="about">
+<div class="section-header">
+<h2 class="section-title">Ce qu’est <span class="text-gradient-gold">WineDB</span></h2>
+<p class="section-subtitle">Un jeu de données relationnel sur les grands vins, avec producteurs, cuvées et millésimes, construit sous forme de tables liées que vous pouvez interroger en SQL dès le premier téléchargement.</p>
+</div>
+<div class="glass-panel" style="padding: 2rem 2.2rem; margin-bottom: 1.8rem;">
+<p style="margin: 0 0 1rem 0;">WineDB stocke les données sur les grands vins comme le fait une base de données, et non comme un tableur. Chaque producteur est une ligne de <code class="inline-code">wineries</code>, chaque cuvée une ligne de <code class="inline-code">wines</code> et chaque vin et millésime une ligne de <code class="inline-code">vintages</code>. Les parts de cépage se trouvent dans <code class="inline-code">blends</code>, une ligne par cépage et par millésime, et les mots-clés de dégustation dans <code class="inline-code">tasting_profiles</code>, une ligne par descripteur et par millésime. Les appellations ont leur propre table, et une table <code class="inline-code">data_sources</code> contient les entrées vers lesquelles pointent les lignes de millésimes et de domaines au moyen d’un <code class="inline-code">source_id</code>.</p>
+<p style="margin: 0 0 1rem 0;">Comme les tables sont normalisées (troisième forme normale), le pays d’un producteur ou la région parente d’une appellation est stocké une seule fois et joint quand vous en avez besoin. Vous n’avez pas à nettoyer du texte répété ni à découper une chaîne d’assemblage comme « 78% Cabernet, 8% Merlot » avant de pouvoir la sommer ou la filtrer : chaque part est déjà un nombre sur sa propre ligne, et la base de données refuse un assemblage dont le total dépasse 100 001%.</p>
+<p style="margin: 0;">Le snapshot complet contient 3 675 enregistrements de millésimes pour 143 vins de 106 domaines, avec 7 746 enregistrements d’assemblages, 18 315 descripteurs de dégustation, 57 appellations et 3 746 entrées dans <code class="inline-code">data_sources</code>. Les millésimes vont de 1989 à 2023. L’échantillon gratuit contient 59 de ces millésimes de 26 producteurs, pour que vous puissiez vérifier la structure et votre code d’import avant d’acheter.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.8rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Table</th>
+<th>Snapshot complet ($49)</th>
+<th>Échantillon gratuit</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Enregistrements de millésimes (<code>vintages</code>)</td><td>3 675</td><td>59</td></tr>
+<tr><td>Enregistrements de domaines (<code>wineries</code>)</td><td>106</td><td>26</td></tr>
+<tr><td>Enregistrements de vins (cuvées) (<code>wines</code>)</td><td>143</td><td>27</td></tr>
+<tr><td>Enregistrements d’assemblages (<code>blends</code>)</td><td>7 746</td><td>171</td></tr>
+<tr><td>Descripteurs de dégustation (<code>tasting_profiles</code>)</td><td>18 315</td><td>236</td></tr>
+<tr><td>Enregistrements d’appellations (<code>appellations</code>)</td><td>57</td><td>27</td></tr>
+<tr><td>Entrées de <code>data_sources</code></td><td>3 746</td><td>59 (aperçu SQLite uniquement)</td></tr>
+<tr><td>Formats</td><td>SQLite, dump SQL, 7 fichiers CSV, 7 fichiers JSON</td><td>Aperçu SQLite, 6 fichiers CSV</td></tr>
+</tbody>
+</table>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Développeurs d’applications sur le vin</h3>
+<p>Utilisez-le comme backend relationnel prêt à l’emploi pour un prototype de cave, de carte des vins ou de catalogue : producteurs, cuvées, millésimes et répartition des cépages avec les clés étrangères déjà en place, pour construire écrans et requêtes avant de vous procurer vos propres données.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Ingénieurs de données</h3>
+<p>Chargez directement le fichier SQLite, ou importez les exports CSV ou JSON dans PostgreSQL, DuckDB, un entrepôt de données ou un dataframe. Le snapshot complet fournit les mêmes tables dans chaque format. L’échantillon utilise les mêmes noms de tables et de colonnes mais moins de colonnes : le code écrit pour lui n’a besoin que des colonnes supplémentaires.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Enseignants et apprenants en SQL</h3>
+<p>Le schéma est un exemple compact et réel de normalisation : des jointures un-à-plusieurs des producteurs vers les vins puis les millésimes, une table d’assemblages à plusieurs lignes par millésime, des contraintes de vérification et des triggers que vous pouvez lire, interroger et tester.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Analystes qui évaluent d’abord</h3>
+<p>Ouvrez l’échantillon gratuit, lisez le dictionnaire de données et lancez vos propres requêtes. Le dictionnaire de données indique pour chaque colonne comment ses valeurs sont produites, pour que vous puissiez décider avant de payer si le snapshot complet convient à votre projet.</p>
+</div>
+</div>
+</section>
 <!-- Interactive Sommelier Explorer -->
 <section class="explorer-section" id="explorer">
 <div class="section-header">
@@ -519,12 +720,76 @@
 <div class="arch-card glass-panel">
 <div class="arch-icon">⚖️</div>
 <h3>Trigger de contrôle de la somme d’assemblage</h3>
-<p>Le trigger <code>trg_check_blend_sum_insert</code> se déclenche à chaque INSERT ou UPDATE sur <code>blends</code>. Si la somme cumulée des cépages d’un millésime dépasse <code>100.001%</code>, SQLite lève immédiatement <code>ABORT</code>.</p>
+<p>Les triggers de base de données <code>trg_check_blend_sum_insert</code> et <code>trg_check_blend_sum_update</code> se déclenchent à chaque INSERT ou UPDATE sur <code>blends</code> (<code>vintage_blends</code>). Si la somme cumulée des cépages d’un millésime dépasse <code>100.001%</code>, SQLite lève immédiatement un <code>ABORT</code>.</p>
 </div>
 <div class="arch-card glass-panel">
 <div class="arch-icon">📖</div>
 <h3>Champs documentés</h3>
 <p>Chaque table et chaque colonne, y compris la façon dont leurs valeurs sont produites, sont décrites dans le <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">dictionnaire de données</a>.</p>
+</div>
+</div>
+</section>
+<!-- Field reference (from DATA_DICTIONARY.md) -->
+<section class="arch-section" id="fields" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Champs <span class="text-gradient-gold">principaux</span></h2>
+<p class="section-subtitle">Les colonnes que la plupart des projets utilisent, par table. Le dictionnaire de données liste chaque colonne avec son type, sa contrainte et la façon dont ses valeurs sont produites.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.4rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Table</th>
+<th>Champ</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>vintages</code></td><td><code>vintage_id</code></td><td>Entier</td><td>Identifiant unique de la ligne ; la clé vers laquelle pointent les lignes d’assemblage et de dégustation</td></tr>
+<tr><td><code>vintages</code></td><td><code>winery_name</code>, <code>wine_name</code></td><td>Chaîne</td><td>Producteur et vin (cuvée) de la ligne</td></tr>
+<tr><td><code>vintages</code></td><td><code>vintage_year</code></td><td>Entier</td><td>Millésime</td></tr>
+<tr><td><code>vintages</code></td><td><code>abv_percent</code></td><td>Décimal</td><td>Titre alcoométrique volumique, entre 0 et 25</td></tr>
+<tr><td><code>vintages</code></td><td><code>bottle_volume_ml</code></td><td>Entier</td><td>Volume de la bouteille en ml (750 sur chaque ligne)</td></tr>
+<tr><td><code>vintages</code></td><td><code>aging_regime</code></td><td>Chaîne</td><td>Élevage en fût ou en barrique, tel que saisi</td></tr>
+<tr><td><code>vintages</code></td><td><code>release_price_usd</code></td><td>Décimal</td><td>Prix de sortie en dollars américains, tel que saisi</td></tr>
+<tr><td><code>vintages</code></td><td><code>valuation_index_usd</code></td><td>Décimal</td><td>Un indice modélisé, calculé à partir du prix de sortie et de l’année, et non un prix de vente observé</td></tr>
+<tr><td><code>vintages</code></td><td><code>residual_sugar_g_l</code>, <code>acidity_g_l</code></td><td>Décimal</td><td>Sucre résiduel et acidité en g/L, saisis par vin (snapshot complet uniquement)</td></tr>
+<tr><td><code>vintages</code></td><td><code>organic_certification</code></td><td>Chaîne</td><td>Texte libre saisi par vin (snapshot complet uniquement)</td></tr>
+<tr><td><code>vintages</code></td><td><code>source_id</code>, <code>source_url</code></td><td>Entier, chaîne</td><td>Lien vers l’entrée <code>data_sources</code> de la ligne et l’URL qui y est enregistrée</td></tr>
+<tr><td><code>blends</code></td><td><code>variety_name</code>, <code>percent</code></td><td>Chaîne, décimal</td><td>Cépage et sa part dans le millésime ; les parts d’un millésime ne peuvent pas dépasser 100.001</td></tr>
+<tr><td><code>tasting_profiles</code></td><td><code>descriptor</code></td><td>Chaîne</td><td>Mot-clé de dégustation comme cassis, graphite ou vanille</td></tr>
+<tr><td><code>wineries</code></td><td><code>name</code>, <code>country</code>, <code>region</code>, <code>founded_year</code></td><td>Chaîne, entier</td><td>Nom du producteur, pays, région viticole et année de fondation, tels que saisis</td></tr>
+<tr><td><code>wines</code></td><td><code>wine_type</code>, <code>appellation_name</code></td><td>Chaîne</td><td>Style (rouge, blanc, ...) et appellation de la cuvée</td></tr>
+<tr><td><code>appellations</code></td><td><code>name</code>, <code>country</code>, <code>classification</code>, <code>parent_region</code></td><td>Chaîne</td><td>Appellation, son pays, sa classe telle que saisie et la région plus large</td></tr>
+<tr><td><code>data_sources</code></td><td><code>source_type</code>, <code>source_name</code>, <code>source_url_or_id</code></td><td>Chaîne</td><td>Libellé, nom et URL ou ID de chaque entrée (un fichier CSV dans le snapshot complet, une table dans l’aperçu SQLite de l’échantillon)</td></tr>
+</tbody>
+</table>
+</div>
+<p style="max-width: 860px; margin: 0 auto; color: var(--text-muted); font-size: 0.95rem;">Dans le fichier SQLite, les tables des millésimes et des assemblages s’appellent <code class="inline-code">wine_vintages</code> et <code class="inline-code">vintage_blends</code> ; les fichiers CSV et JSON utilisent les noms courts ci-dessus. La table <code class="inline-code">vintages</code> complète compte 17 colonnes et celle de l’échantillon 11. Lisez le <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">dictionnaire de données</a> et la <a href="/SOURCES.md" style="color: #d4af37; text-decoration: underline;">page des sources</a> avant de vous fier à un champ : ils indiquent, colonne par colonne, quelles valeurs sont saisies à la main, lesquelles sont fixées par une formule et lesquelles sont modélisées.</p>
+</section>
+<!-- Editions & updates -->
+<section class="arch-section" id="updates" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Éditions et <span class="text-gradient-gold">mises à jour</span></h2>
+<p class="section-subtitle">Chaque construction publiée est une édition nommée par année et par mois.</p>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Édition actuelle : 2026.09</h3>
+<p>Le snapshot en vente est l’édition 2026.09. Ses données ont changé pour la dernière fois le 27 septembre 2026, lors de la publication de la construction du corpus complet.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Construction mensuelle</h3>
+<p>Une construction est programmée chaque mois. Une construction programmée ne publie une nouvelle édition que si les données ont changé depuis la précédente, au lieu de redater les mêmes données.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Un lien, l’édition actuelle</h3>
+<p>Après le paiement, vous obtenez une page de téléchargement permanente. Le lien reste valide et fournit toujours l’édition actuelle : si vous le rouvrez plus tard, vous obtenez la construction la plus récente.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Contrôle des effectifs</h3>
+<p>La construction échoue si le nombre de millésimes, de domaines ou de sources de données diffère des chiffres affichés sur cette page : ces trois effectifs correspondent donc toujours au fichier que vous téléchargez.</p>
 </div>
 </div>
 </section>
@@ -586,6 +851,47 @@
 </div>
 <p class="custom-line" style="margin-top:24px;text-align:center;font-size:0.88rem;color:var(--text-muted);">Travaux sur mesure (sous-ensembles, pipelines d’extraction, mapping de schéma) : à partir de $99 — <a href="#enterprise-contact" style="color:var(--color-gold);text-decoration:underline;">contactez-nous</a></p>
 </section>
+<!-- BEGIN:faq (mirrored in the FAQPage JSON-LD) -->
+<section class="arch-section" id="faq" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Questions <span class="text-gradient-gold">fréquentes</span></h2>
+</div>
+<div class="arch-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+<div class="arch-card glass-panel">
+<h3>Que contient le Full Dataset Snapshot à $49 ?</h3>
+<p>La base de données relationnelle complète : 3 675 enregistrements de millésimes pour 143 vins de 106 domaines, 7 746 enregistrements d’assemblages, 18 315 descripteurs de dégustation, 57 appellations et une table data_sources de 3 746 lignes. Elle est fournie sous forme de base SQLite, de dump SQL, de 7 fichiers CSV et de 7 fichiers JSON, avec un dictionnaire de données et une licence commerciale.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Que contient l’échantillon gratuit ?</h3>
+<p>59 millésimes de 26 producteurs dans 6 fichiers CSV, plus un aperçu SQLite, sous licence CC BY 4.0. Il utilise les mêmes noms de tables et de colonnes que le snapshot complet mais moins de colonnes : son fichier des millésimes compte 11 des 17 colonnes, et la table data_sources n’apparaît que dans l’aperçu SQLite.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Comment est-ce que je reçois les données après le paiement ?</h3>
+<p>Le paiement se fait sur Stripe. Après le paiement, vous êtes redirigé vers une page de téléchargement du fichier ZIP, et l’e-mail de reçu Stripe contient le même lien permanent. Le lien reste valide et fournit toujours l’édition actuelle.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>À quelle fréquence WineDB est-il mis à jour ?</h3>
+<p>Une construction est programmée chaque mois, et une construction programmée ne publie une nouvelle édition que si les données ont changé. L’édition actuelle est la 2026.09, dont les données ont changé pour la dernière fois le 27 septembre 2026.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Comment fonctionne le contrôle de la somme de l’assemblage ?</h3>
+<p>Deux triggers SQLite, trg_check_blend_sum_insert et trg_check_blend_sum_update, s’exécutent à chaque insertion ou mise à jour de la table des assemblages. Si les parts d’un millésime totalisaient plus de 100.001 pour cent, l’écriture est annulée.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>valuation_index_usd est-il un prix de marché ?</h3>
+<p>Non. C’est un indice modélisé, calculé à partir du prix de sortie du vin et de l’année du millésime, et aucune valeur ne provient d’une vente observée. Le dictionnaire de données donne la formule.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>D’où viennent les valeurs ?</h3>
+<p>Aucune valeur n’est récupérée d’une source externe lors de la construction de WineDB ; chaque entrée est un fichier du dépôt de construction. Le dictionnaire de données et la page des sources indiquent, colonne par colonne, quelles valeurs sont saisies à la main, lesquelles sont fixées par une formule et lesquelles sont modélisées.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Quelle licence s’applique ?</h3>
+<p>L’échantillon gratuit et sa documentation sont sous licence CC BY 4.0 : vous pouvez donc les utiliser et les adapter en citant la source. Le snapshot complet est vendu sous une licence commerciale de base de données avec des droits commerciaux perpétuels.</p>
+</div>
+</div>
+</section>
+<!-- END:faq -->
 <!-- On-Page Enterprise Scope Request Form & Contact Section -->
 <section class="arch-section" id="enterprise-contact" style="padding-top: 3rem; max-width: 860px; margin: 0 auto 4rem auto;">
 <div class="glass-panel" style="padding: 2.5rem; border-radius: 24px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
@@ -641,7 +947,7 @@
 <textarea class="form-textarea" id="page-req-scope" placeholder="Décrivez précisément la couverture dont vous avez besoin (ex. : 'Nous avons besoin de 10 ans d’historique de prix et des pourcentages d’assemblage pour tous les crus classés de Pauillac et Margaux, mis à jour quotidiennement via un webhook Apify...')" required="" style="min-height: 120px;"></textarea>
 </div>
 <div class="form-success-alert" id="page-form-success-box" style="display: none; margin-bottom: 1.5rem;">
-<h4 style="margin: 0 0 0.5rem 0; color: #fff;">🎉 Périmètre sur mesure enregistré !</h4>
+<h3 style="margin: 0 0 0.5rem 0; color: #fff; font-size: 1rem;">🎉 Périmètre sur mesure enregistré !</h3>
 <p style="margin: 0; font-size: 0.88rem;">Notre équipe technique (<code>winedb@dataengineered.io</code>) a bien reçu les spécifications de votre périmètre Enterprise. Nous examinerons vos besoins et vous enverrons un devis d’extraction adapté directement par e-mail (<strong id="page-sent-email-display" style="color: #d4af37;"></strong>) sous 4 heures ouvrées.</p>
 <div style="margin-top: 1rem;">
 <a class="btn btn-secondary" href="#" id="page-fallback-mailto-btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Copier la demande pour l’envoyer par e-mail</a>
@@ -798,6 +1104,6 @@
   "retry": "Réessayer l’envoi →"
 }
 </script>
-<script src="/app.js?v=2.1.7"></script>
+<script src="/app.js?v=2.1.8"></script>
 </body>
 </html>

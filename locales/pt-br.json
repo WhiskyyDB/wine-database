@@ -5,6 +5,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "0424f6e7026fa4bc": {
+  "src": "Table",
+  "t": "Tabela",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0435562cc580d345": {
   "src": "SQLite, SQL, CSV and JSON",
   "t": "SQLite, SQL, CSV e JSON",
@@ -16,6 +22,12 @@
   "t": "Sua composição varietal é {0} ({1}).",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "077bc1c2ab893bf3": {
+  "src": "What does the {0} Full Dataset Snapshot include?",
+  "t": "O que inclui o Full Dataset Snapshot de {0}?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "07f6e7e7ad500f56": {
   "src": "The {0} {1} from {2} is a sparkling wine from {3}, {4}, bottled at {5} ABV in a {6} mL format.",
@@ -41,6 +53,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "09e6caf3e28ee266": {
+  "src": "Data engineers",
+  "t": "Engenheiros de dados",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "0ab7bf1a8ceb5f2b": {
   "src": "Alcohol by Volume",
   "t": "Teor alcoólico",
@@ -64,6 +82,12 @@
   "t": "<0>✓</0> Edição atual ({1}) e direitos comerciais",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "0fe3f36d390f8280": {
+  "src": "release_price_usd",
+  "t": "release_price_usd",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1181348c27daa9b0": {
   "src": "Grape Variety",
@@ -101,6 +125,18 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "1648f1a9294ede25": {
+  "src": "WineDB stores fine wine data the way a database stores it, not the way a spreadsheet does. Each producer is one row in {0}, each cuvee is one row in {1}, and each wine and year is one row in {2}. Grape shares sit in {3}, one row per variety and vintage, and tasting keywords sit in {4}, one row per descriptor and vintage. Appellations have their own table, and a {5} table holds the entries that vintage and winery rows point to through a {6}.",
+  "t": "O WineDB armazena dados de vinhos finos como um banco de dados faz, e não como uma planilha. Cada produtor é uma linha em {0}, cada cuvée é uma linha em {1} e cada vinho e safra é uma linha em {2}. As proporções de uva ficam em {3}, uma linha por variedade e safra, e as palavras-chave de degustação ficam em {4}, uma linha por descritor e safra. As denominações têm sua própria tabela, e uma tabela {5} guarda as entradas para as quais as linhas de safras e vinícolas apontam por meio de um {6}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "178c74ce39f3392f": {
+  "src": "Because the tables are normalized (third normal form), a producer's country or an appellation's parent region is stored once and joined in when you need it. You do not have to clean repeated text or split a blend string such as \"{0} Cabernet, {1} Merlot\" before you can sum or filter it: every share is already a number in its own row, and the database refuses a blend that adds up to more than {2}.",
+  "t": "Como as tabelas são normalizadas (terceira forma normal), o país de um produtor ou a região principal de uma denominação é armazenado uma única vez e unido quando você precisa. Você não precisa limpar texto repetido nem dividir uma string de corte como \"{0} Cabernet, {1} Merlot\" antes de poder somá-la ou filtrá-la: cada proporção já é um número em sua própria linha, e o banco de dados recusa um corte cuja soma passe de {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "17c2673deff229de": {
   "src": "🚀 Submit Enterprise Request to Engineering →",
   "t": "🚀 Enviar solicitação Enterprise à engenharia →",
@@ -113,17 +149,41 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "194e4b3b01039073": {
+  "src": "No value is fetched from an external source when WineDB is built; every input is a file in the build repository. The data dictionary and the sources page state, column by column, which values are entered by hand, which are set by a formula and which are modelled.",
+  "t": "Nenhum valor é obtido de uma fonte externa quando o WineDB é gerado; cada entrada é um arquivo do repositório de build. O dicionário de dados e a página de fontes informam, coluna por coluna, quais valores são inseridos à mão, quais são definidos por uma fórmula e quais são modelados.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "1959ee69eb042b7c": {
+  "src": "{0} free sample: SQLite preview",
+  "t": "Amostra gratuita do {0}: prévia em SQLite",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1a7b6b43637ac7b2": {
   "src": "License details →",
   "t": "Detalhes da licença →",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "1b1399504d83d844": {
+  "src": "wine vintages",
+  "t": "safras de vinho",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "1ca3f42cd0530bfd": {
   "src": "Source link ↗",
   "t": "Link da fonte ↗",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "1cbcc7e4f9d34a5b": {
+  "src": "The snapshot on sale is edition {0}. Its data last changed on {1} September {2}, when the full corpus build was published.",
+  "t": "O snapshot à venda é a edição {0}. Seus dados mudaram pela última vez em {1} de setembro de {2}, quando o build do corpus completo foi publicado.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "1cf5db688e13160e": {
   "src": "{0} {1} ({2}) Structured Vintage Record",
@@ -149,6 +209,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "213c6bbda74dd7ba": {
+  "src": "Appellation records ({0})",
+  "t": "Registros de denominações ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2363f1d6892b534e": {
   "src": "The {0} {1} from {2} is a red wine from {3}, {4}, {5}, bottled at {6} ABV in a {7} mL format.",
   "t": "O {1} {0} de {2} é um vinho tinto de {3}, {4}, {5}, engarrafado com {6} de teor alcoólico em formato de {7} mL.",
@@ -167,11 +233,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "25dbaea9245dba07": {
+  "src": "The columns most projects use, by table. The data dictionary lists every column with its type, its constraint and how its values are made.",
+  "t": "As colunas que a maioria dos projetos usa, por tabela. O dicionário de dados lista cada coluna com seu tipo, sua restrição e como seus valores são gerados.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "25eb2d14e70b0a78": {
+  "src": "Two SQLite triggers, trg_check_blend_sum_insert and trg_check_blend_sum_update, run on every insert or update to the blend table. If the shares of one vintage would add up to more than {0} percent, the write is aborted.",
+  "t": "Dois triggers do SQLite, trg_check_blend_sum_insert e trg_check_blend_sum_update, são executados a cada inserção ou atualização na tabela de cortes. Se as proporções de uma safra somassem mais de {0} por cento, a gravação é cancelada.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "262ac1ec2559fbe3": {
   "src": "This vintage carries a production run of {0} cases and a release price of {1}.",
   "t": "Esta safra tem uma produção de {0} caixas e um preço de lançamento de {1}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "26704f47e4b3a6e3": {
+  "src": "The schema is a compact, real-world example of normalization: one-to-many joins from producers to wines to vintages, a many-row blend table per vintage, check constraints and triggers that you can read, query and test.",
+  "t": "O esquema é um exemplo compacto e real de normalização: joins de um para muitos de produtores a vinhos e a safras, uma tabela de cortes com várias linhas por safra, e restrições de verificação e triggers que você pode ler, consultar e testar.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "269687a2c87cc55c": {
   "src": "Relational <0>{1} Architecture</0>",
@@ -185,11 +269,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "276c70f9a0807345": {
+  "src": "Editions &amp; <0>Updates</0>",
+  "t": "Edições e <0>atualizações</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "277c96e561e18686": {
   "src": "Sommelier <0>Vintage Portal</0>",
   "t": "<0>Portal de safras</0> para sommeliers",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "2804d9f16a38553f": {
+  "src": "Formats",
+  "t": "Formatos",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2868247537c508be": {
+  "src": "valuation_index_usd",
+  "t": "valuation_index_usd",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "28712ea0e6fb3bff": {
+  "src": "Vintage records ({0})",
+  "t": "Registros de safras ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "29a6df795dbd5e0a": {
   "src": "Third-Normal Form ({0})",
@@ -203,11 +311,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "2a9726af199c3cdb": {
+  "src": "Entries in {0}",
+  "t": "Entradas em {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "2b49250cad278a0c": {
   "src": "Adrianna Vineyard Mundus Bacillus {0} — vintage | WineDB",
   "t": "Adrianna Vineyard Mundus Bacillus {0} — safra | WineDB",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "2b969946a57b2a6a": {
+  "src": "SQL teachers and learners",
+  "t": "Professores e estudantes de SQL",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "2bf64f0c0d65338b": {
+  "src": "fine wine database",
+  "t": "banco de dados de vinhos finos",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2d11aad53f0cc582": {
   "src": "Harvest Vintage",
@@ -226,6 +352,12 @@
   "t": "Fontes",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "2ed00f82d47fba4d": {
+  "src": "Count checks",
+  "t": "Verificação de contagens",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "2fa43c2542b5da0a": {
   "src": "Composition %",
@@ -281,11 +413,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "365e5b55b3df6803": {
+  "src": "Cask or barrel maturation, as entered",
+  "t": "Envelhecimento em barril ou barrica, como inserido",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "37b391d7c3261ddb": {
   "src": "Tasting Descriptors",
   "t": "Descritores de degustação",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "381b027864725aa4": {
+  "src": "Producer name, country, wine region and founding year, as entered",
+  "t": "Nome do produtor, país, região vinícola e ano de fundação, como inseridos",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "385b4b232f2a109b": {
   "src": "Most Popular",
@@ -293,17 +437,47 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "38dbf3ff7ac0a6f9": {
+  "src": "appellations",
+  "t": "denominações",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3b36fb97934afc59": {
+  "src": "Tasting descriptors ({0})",
+  "t": "Descritores de degustação ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3bfc0642e9733f7e": {
   "src": "<0>Home</0> › Winery directory",
   "t": "<0>Início</0> › Diretório de vinícolas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3d77563e25e443bb": {
+  "src": "bottle_volume_ml",
+  "t": "bottle_volume_ml",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3da64b9e2fd07e1f": {
   "src": "<0>📦</0> Complete <1>{2} Vintages</1> across <3>{4} Wineries</3>",
   "t": "<0>📦</0> <1>{2} safras</1> completas em <3>{4} vinícolas</3>",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3deb7456519697ec": {
+  "src": "Type",
+  "t": "Tipo",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "3df63b7acb0522da": {
+  "src": "String",
+  "t": "Texto",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "3e1a08a9f933e76c": {
   "src": "Iconic Producers",
@@ -317,6 +491,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "3eb6390a7d09835a": {
+  "src": "Free sample",
+  "t": "Amostra gratuita",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "3f53bbb3b23f3917": {
   "src": "Maturation regime: {0}.",
   "t": "Regime de amadurecimento: {0}.",
@@ -328,6 +508,12 @@
   "t": "Dicionário de dados",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "3ff5b4effc70a08f": {
+  "src": "wineries",
+  "t": "vinícolas",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "40e496db7a0d6b76": {
   "src": "Varietal Blend Records",
@@ -359,6 +545,24 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4261955bf24132fd": {
+  "src": "Bottle volume in milliliters",
+  "t": "Volume da garrafa em mililitros",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "442cf884f66644f7": {
+  "src": "grape varieties",
+  "t": "variedades de uva",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "44b6f3d6c6a2e141": {
+  "src": "A build is scheduled every month, and a scheduled build publishes a new edition only when the data has changed. The current edition is {0}, whose data last changed on {1} September {2}.",
+  "t": "Há um build agendado todo mês, e um build agendado só publica uma nova edição quando os dados mudaram. A edição atual é a {0}, cujos dados mudaram pela última vez em {1} de setembro de {2}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "45f6f5ced26b5e62": {
   "src": "Format (ml)",
   "t": "Formato (ml)",
@@ -382,6 +586,12 @@
   "t": "Todas as uvas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "4a84f4e1a18dff0d": {
+  "src": "String, Integer",
+  "t": "Texto, inteiro",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "4b064fc45dd5f87a": {
   "src": "Already paid via Stripe? Your receipt email contains your permanent download link. Need help? winedb@dataengineered.io",
@@ -413,6 +623,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "4f11dabbf04550df": {
+  "src": "aging_regime",
+  "t": "aging_regime",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "4f2f5ade69675c16": {
   "src": "<0>⚡</0> Stripe Verified Merchant",
   "t": "<0>⚡</0> Comerciante verificado pela Stripe",
@@ -424,6 +640,18 @@
   "t": "Nenhum descritor organoléptico corresponde.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "516d33986779cc0f": {
+  "src": "A build is scheduled every month. A scheduled build publishes a new edition only when the data has changed since the last one, rather than re-stamping the same data.",
+  "t": "Há um build agendado todo mês. Um build agendado só publica uma nova edição quando os dados mudaram desde a anterior, em vez de redatar os mesmos dados.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "5283bc6708f0459a": {
+  "src": "Link to the row's {0} entry and the URL recorded there",
+  "t": "Vínculo com a entrada de {0} da linha e a URL registrada nela",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "539c4ada4ccd71b0": {
   "src": "Blend Sum Check Trigger",
@@ -449,6 +677,24 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "55f8ebc805e65b5b": {
+  "src": "Description",
+  "t": "Descrição",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "56b24954548baa93": {
+  "src": "percent",
+  "t": "percent",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "57184712d9e3cf51": {
+  "src": "The free sample and its documentation are licensed CC BY {0}, so you can use and adapt them with attribution. The full snapshot is sold under a commercial database licence with perpetual commercial rights.",
+  "t": "A amostra gratuita e sua documentação estão sob a licença CC BY {0}, então você pode usá-las e adaptá-las com atribuição. O snapshot completo é vendido sob uma licença comercial de banco de dados com direitos comerciais perpétuos.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "576539780a59f72b": {
   "src": "Subset of the snapshot",
   "t": "Subconjunto do snapshot",
@@ -473,6 +719,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "5ce9110ce14c4ad4": {
+  "src": "Style (red, white, ...) and appellation of the cuvee",
+  "t": "Estilo (tinto, branco, ...) e denominação da cuvée",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "5dd3ebd07e58f3ee": {
   "src": "Commercial Tiers",
   "t": "Planos comerciais",
@@ -484,6 +736,18 @@
   "t": "{0} {1} de {2} (corte {3}): {4} de álcool, garrafa de {5} mL. Amadurecimento de {6} meses, carvalho francês novo…",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "5eeb787c3e2c14f8": {
+  "src": "No. It is a modelled index computed from the wine's release price and the vintage year, and no value comes from an observed sale. The data dictionary gives the formula.",
+  "t": "Não. É um índice modelado, calculado a partir do preço de lançamento do vinho e do ano da safra, e nenhum valor vem de uma venda observada. O dicionário de dados traz a fórmula.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "5f17347daa782a8a": {
+  "src": "Alcohol by volume, between {0} and {1}",
+  "t": "Teor alcoólico por volume, entre {0} e {1}",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "5f60b69e5968c989": {
   "src": "Sample Preview",
@@ -515,11 +779,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "64435fd82de7b1d6": {
+  "src": "Float",
+  "t": "Decimal",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "644a597bd74c9fb9": {
+  "src": "Residual sugar and acidity in g/L, as entered per wine (full snapshot only)",
+  "t": "Açúcar residual e acidez em g/L, inseridos por vinho (só no snapshot completo)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "645f99d7eeba206b": {
+  "src": "tasting descriptors",
+  "t": "descritores de degustação",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "66324118cc1dffa5": {
   "src": "<0>📖</0> Data dictionary and commercial licence",
   "t": "<0>📖</0> Dicionário de dados e licença comercial",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "669f7cd025016646": {
+  "src": "relational database",
+  "t": "banco de dados relacional",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "66a189005558f51c": {
   "src": "Download Sample CSVs",
@@ -557,6 +845,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "6a2c484d0d50f48b": {
+  "src": "A relational fine wine dataset of producers, cuvees and vintages, built as linked tables you can query with SQL from the first download.",
+  "t": "Um conjunto de dados relacional de vinhos finos com produtores, cuvées e safras, organizado em tabelas vinculadas que você pode consultar com SQL desde o primeiro download.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "6b0a1be99a1db6f4": {
   "src": "{0} wineries and producers",
   "t": "{0} vinícolas e produtores",
@@ -568,6 +862,12 @@
   "t": "Sobre",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "6b473dc7c49a7b1a": {
+  "src": "Share of the grape variety in the vintage blend",
+  "t": "Proporção da variedade de uva no corte da safra",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "6b6e7f0ea118030e": {
   "src": "© {0} WineDB Project. Distributed under CC BY {1}.",
@@ -598,6 +898,12 @@
   "t": "ID da safra",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "6e65b7ea7888fb02": {
+  "src": "Use it as a ready relational backend for a cellar, wine-list or catalogue prototype: producers, cuvees, vintages and varietal breakdowns with foreign keys already in place, so you can build screens and queries before you source your own data.",
+  "t": "Use-o como backend relacional pronto para um protótipo de adega, carta de vinhos ou catálogo: produtores, cuvées, safras e composição varietal com as chaves estrangeiras já definidas, para que você possa criar telas e consultas antes de obter seus próprios dados.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "7015ff9370eebb92": {
   "src": "— also in {0}",
@@ -647,6 +953,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "76fcea4dbd456f77": {
+  "src": "Vintage year of the wine row",
+  "t": "Ano da safra da linha do vinho",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7787700ddec9ef1c": {
   "src": "Release Price",
   "t": "Preço de lançamento",
@@ -683,6 +995,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "7cb3dedf1742a61c": {
+  "src": "Producer and wine (cuvee) of the row",
+  "t": "Produtor e vinho (cuvée) da linha",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "7dac8ef7de8b3194": {
   "src": "{0} Architecture",
   "t": "Arquitetura {0}",
@@ -694,6 +1012,12 @@
   "t": "Planilhas planas repetem milhares de vezes os anos de fundação dos produtores e os detalhes das denominações. O WineDB normaliza as entidades em {0}, {1}, {2}, {3} e {4}, vinculadas por chaves estrangeiras rígidas.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "7fb0763af297c9d7": {
+  "src": "Grape variety of a blend row",
+  "t": "Variedade de uva de uma linha de corte",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8152f603a4652990": {
   "src": "💳 Pay with Stripe ({0} USD)",
@@ -707,11 +1031,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "847d4bf0d92a510c": {
+  "src": "Checkout runs on Stripe. After payment you are sent to a download page for the ZIP file, and your Stripe receipt email contains the same permanent link. The link stays valid and always serves the current edition.",
+  "t": "O pagamento é feito no Stripe. Após o pagamento, você é levado a uma página de download do arquivo ZIP, e o e-mail de recibo do Stripe contém o mesmo link permanente. O link continua válido e sempre entrega a edição atual.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "84b0433cbc1025cf": {
   "src": "Free Preview Sample",
   "t": "Amostra gratuita de prévia",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "8646af41c1d66fef": {
+  "src": "Vintage year",
+  "t": "Ano da safra",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "86f92dc303f29abf": {
   "src": "⚠️ Your request was not sent",
@@ -743,6 +1079,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "885dc32f3795bd0c": {
+  "src": "descriptor",
+  "t": "descriptor",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "88dfbfc29bf4b22e": {
   "src": "Get the dataset",
   "t": "Obter o conjunto de dados",
@@ -766,6 +1108,12 @@
   "t": "A base relacional de {0} <1>safras finas de classe mundial</1>",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "8a9ef60b6b19e855": {
+  "src": "Appellation, its country, its class label as entered and the broader region",
+  "t": "Denominação, seu país, sua classe como inserida e a região mais ampla",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "8c16b9b14d66bb31": {
   "src": "OK (≤ {0})",
@@ -809,6 +1157,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "90b23bef8b8bd9b6": {
+  "src": "Current edition: {0}",
+  "t": "Edição atual: {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "90b35dcc0d3e01d4": {
   "src": "Send Custom Request →",
   "t": "Enviar solicitação personalizada →",
@@ -851,11 +1205,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "94172256b1681154": {
+  "src": "classification",
+  "t": "classification",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "947e6b58978fc72d": {
+  "src": "Acidity in grams per liter, as entered per wine",
+  "t": "Acidez em gramas por litro, inserida por vinho",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9523126d59d6c39f": {
   "src": "Preferred Delivery Format",
   "t": "Formato de entrega preferido",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "98400b097368960e": {
+  "src": "Main <0>Fields</0>",
+  "t": "Campos <0>principais</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "98487eb91d81d768": {
+  "src": "variety_name",
+  "t": "variety_name",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "98e65ff321b86e3a": {
   "src": "Partitioned CSV / Parquet Tables",
@@ -869,6 +1247,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "9b146a5f13dccd7c": {
+  "src": "Frequently Asked <0>Questions</0>",
+  "t": "Perguntas <0>frequentes</0>",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "9d990a7f25a26957": {
   "src": "What is included in the Free Sample versus the {0} Full Dataset Snapshot?",
   "t": "O que está incluído na amostra gratuita em comparação com o Full Dataset Snapshot de {0}?",
@@ -880,6 +1264,30 @@
   "t": "<0>🔒</0> Checkout seguro Stripe",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "9edcffff4461c908": {
+  "src": "Integer",
+  "t": "Inteiro",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9f1f28c59848160a": {
+  "src": "The full snapshot holds {0} vintage records for {1} wines from {2} wineries, with {3} varietal blend records, {4} tasting descriptors, {5} appellations and {6} entries in {7}. Vintage years run from {8} to {9}. The free sample holds {10} of those vintages from {11} producers, so you can check the layout and your import code before you buy.",
+  "t": "O snapshot completo contém {0} registros de safras de {1} vinhos de {2} vinícolas, com {3} registros de cortes varietais, {4} descritores de degustação, {5} denominações e {6} entradas em {7}. Os anos de safra vão de {8} a {9}. A amostra gratuita contém {10} dessas safras de {11} produtores, para que você possa conferir a estrutura e seu código de importação antes de comprar.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "9fab591b36822455": {
+  "src": "SQLite preview, {0} CSV files",
+  "t": "Prévia em SQLite, {0} arquivos CSV",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "a00473b387aea421": {
+  "src": "The complete relational database: {0} vintage records for {1} wines from {2} wineries, {3} varietal blend records, {4} tasting descriptors, {5} appellations and a {6}-row data_sources table. It ships as a SQLite database, a SQL dump, {7} CSV files and {8} JSON files, with a data dictionary and a commercial licence.",
+  "t": "O banco de dados relacional completo: {0} registros de safras de {1} vinhos de {2} vinícolas, {3} registros de cortes varietais, {4} descritores de degustação, {5} denominações e uma tabela data_sources com {6} linhas. É entregue como banco de dados SQLite, dump SQL, {7} arquivos CSV e {8} arquivos JSON, com dicionário de dados e licença comercial.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a04f5371a3badc85": {
   "src": "Copied — paste it into an email to winedb@dataengineered.io",
@@ -893,6 +1301,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "a1d44bcf80e5ff00": {
+  "src": "One link, current edition",
+  "t": "Um link, a edição atual",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "a1d562506b3476e3": {
   "src": "Winery directory",
   "t": "Diretório de vinícolas",
@@ -904,6 +1318,18 @@
   "t": "Categoria",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "a47badc6dc8e5485": {
+  "src": "Is valuation_index_usd a market price?",
+  "t": "O valuation_index_usd é um preço de mercado?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "a527d0de406263f6": {
+  "src": "What <0>WineDB</0> Is",
+  "t": "O que é o <0>WineDB</0>",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "a55a275aa676930d": {
   "src": "Terms",
@@ -923,6 +1349,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "a863fadb15610d44": {
+  "src": "Winery records ({0})",
+  "t": "Registros de vinícolas ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ab47fa4e9f6aada3": {
   "src": "<0>Blend constraint:</0> All varietal composition percentages satisfy the database-level constraint {1} with {2}.",
   "t": "<0>Restrição do corte:</0> todos os percentuais de composição varietal atendem à restrição no nível do banco de dados {1} com {2}.",
@@ -931,9 +1363,9 @@
  },
  "ab6a85d22113e4e5": {
   "src": "{0} — Fine Wine Database of {1} Vintage Records",
-  "t": "{0} — banco de dados de vinhos finos com {1} registros de safras",
-  "by": "claude-opus-5-5",
-  "at": "2026-11-06"
+  "t": "{0} — banco de dados de vinhos finos, {1} safras",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "abb09aaace53d82c": {
   "src": "{0} Relational Record",
@@ -959,6 +1391,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "ad00205d06225d05": {
+  "src": "Unique row identifier; the key that blends and tasting rows point to",
+  "t": "Identificador único da linha; a chave para a qual apontam as linhas de cortes e de degustação",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "adcd0a9247037105": {
+  "src": "Database triggers {0} and {1} fire on every INSERT or UPDATE to {2} ({3}). If the cumulative sum across varieties for a vintage exceeds {4}, SQLite raises an immediate {5}.",
+  "t": "Os triggers de banco de dados {0} e {1} disparam a cada INSERT ou UPDATE em {2} ({3}). Se a soma acumulada das variedades de uma safra passar de {4}, o SQLite gera imediatamente um {5}.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ade4a5cb876639a3": {
   "src": "<0>🗄️</0> {1} Relational `winedb.sqlite`, SQL dump, {2} CSV and {3} JSON exports",
   "t": "<0>🗄️</0> `winedb.sqlite` relacional {1}, dump SQL, {2} exportações CSV e {3} JSON",
@@ -983,11 +1427,35 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b0c3cb58f8f7d2c8": {
+  "src": "{0} free sample: vintages CSV",
+  "t": "Amostra gratuita do {0}: CSV de safras",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b28893c312ab305c": {
   "src": "Browse every page",
   "t": "Navegar por todas as páginas",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b2ffb416163a46b3": {
+  "src": "Where do the values come from?",
+  "t": "De onde vêm os valores?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b30027c5d2d8f7e7": {
+  "src": "String, Float",
+  "t": "Texto, decimal",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "b3512bffed4fe8f6": {
+  "src": "A modelled index computed from the release price and the year, not an observed sale price",
+  "t": "Um índice modelado, calculado a partir do preço de lançamento e do ano, e não um preço de venda observado",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b35ceaf45174fd9b": {
   "src": "Vintage Profile",
@@ -1013,11 +1481,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "b57bc24ea91beb5e": {
+  "src": "Each published build is an edition named by year and month.",
+  "t": "Cada build publicado é uma edição nomeada por ano e mês.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "b64ecb5b39b8c08c": {
   "src": "Unlike flat spreadsheets where varietal blends often sum to mathematical impossibilities like {0}, {1} enforces a SQLite trigger (`trg_check_blend_sum_insert`) that verifies the total varietal blend percentage for any vintage never exceeds {2} (`ABORT`).",
   "t": "Ao contrário de planilhas planas, em que os cortes varietais muitas vezes somam impossibilidades matemáticas como {0}, o {1} aplica um trigger do SQLite (`trg_check_blend_sum_insert`) que verifica se o percentual total do corte varietal de qualquer safra nunca ultrapassa {2} (`ABORT`).",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "b75a3f88b3b4451e": {
+  "src": "What is in the free sample?",
+  "t": "O que há na amostra gratuita?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b7eefa5eef924dcc": {
   "src": "The complete fine wine relational database: SQLite, SQL dump, CSV and JSON.",
@@ -1042,6 +1522,12 @@
   "t": "Baixe {0} registros de safras de vinhos finos em SQLite ou {1} CSVs normalizados: vinícolas, vinhos, safras, cortes varietais, perfis de degustação e denominações. Amostra gratuita de {2} safras.",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "b862fafbd6ce69f8": {
+  "src": "Load the SQLite file directly, or import the CSV or JSON exports into PostgreSQL, DuckDB, a warehouse or a dataframe. The full snapshot ships the same tables in every format. The sample uses the same table and column names but fewer columns, so code written against it needs only the extra columns added.",
+  "t": "Carregue o arquivo SQLite diretamente ou importe as exportações CSV ou JSON no PostgreSQL, DuckDB, um data warehouse ou um dataframe. O snapshot completo traz as mesmas tabelas em todos os formatos. A amostra usa os mesmos nomes de tabelas e colunas, mas menos colunas, então o código escrito para ela só precisa das colunas extras.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "b9e505e0c7f2a305": {
   "src": "<0>✓</0> Appellations table",
@@ -1079,6 +1565,12 @@
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "bed20c1d6b7c4846": {
+  "src": "The build fails if the vintage, winery or data source counts differ from the numbers shown on this page, so those three counts always match the file you download.",
+  "t": "O build falha se as contagens de safras, vinícolas ou fontes de dados forem diferentes dos números mostrados nesta página, então essas três contagens sempre batem com o arquivo que você baixa.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "bfa8e0249b4488b8": {
   "src": "Check constraints and triggers enforced at the database layer.",
   "t": "Restrições de verificação e triggers aplicados na camada do banco de dados.",
@@ -1102,6 +1594,24 @@
   "t": "Opções de enriquecimento de dados",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "c326a4660b674d2f": {
+  "src": "Field",
+  "t": "Campo",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c393987fdd4932fa": {
+  "src": "In the SQLite file the vintage and blend tables are named {0} and {1}; the CSV and JSON files use the short names above. The full {2} table has {3} columns and the sample's has {4}. Read the <5>data dictionary</5> and the <6>sources page</6> before you rely on a field: they state, column by column, which values are entered by hand, which are set by a formula and which are modelled.",
+  "t": "No arquivo SQLite, as tabelas de safras e de cortes se chamam {0} e {1}; os arquivos CSV e JSON usam os nomes curtos acima. A tabela {2} completa tem {3} colunas e a da amostra, {4}. Leia o <5>dicionário de dados</5> e a <6>página de fontes</6> antes de confiar em um campo: eles informam, coluna por coluna, quais valores são inseridos à mão, quais são definidos por uma fórmula e quais são modelados.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c40302484db2f3c6": {
+  "src": "Tasting keyword such as black currant, graphite or vanilla",
+  "t": "Palavra-chave de degustação, como cassis, grafite ou baunilha",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "c416e33125b0535b": {
   "src": "{0}, {1} · Founded {2}",
@@ -1133,6 +1643,18 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "c6a59e1966851f0f": {
+  "src": "Which licence applies?",
+  "t": "Qual licença se aplica?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "c85c1b0adf9d7ba3": {
+  "src": "Grape variety and its share of the vintage; the shares of one vintage may not exceed {0}",
+  "t": "Variedade de uva e sua proporção na safra; as proporções de uma safra não podem passar de {0}",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "c887f5d62d9f5156": {
   "src": "Every table and column, including how its values are made, is described in the <0>data dictionary</0>.",
   "t": "Cada tabela e coluna, incluindo como seus valores são produzidos, está descrita no <0>dicionário de dados</0>.",
@@ -1144,6 +1666,12 @@
   "t": "/ grátis para sempre",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "c972ea4f44502766": {
+  "src": "vintage_year",
+  "t": "vintage_year",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cadd05716ec0ff59": {
   "src": "Describe your exact coverage needs (e.g., 'We require {0}-year historical pricing and blend percentages for all Classified Growths in {1} and {2}, updated daily via Apify webhook...')",
@@ -1157,11 +1685,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "cbd2e291b82dfb4d": {
+  "src": "{0} vintages from {1} producers in {2} CSV files plus a SQLite preview, under CC BY {3}. It uses the same table and column names as the full snapshot but fewer columns: its vintages file has {4} of the {5} columns, and the data_sources table appears only in the SQLite preview.",
+  "t": "{0} safras de {1} produtores em {2} arquivos CSV mais uma prévia em SQLite, sob a licença CC BY {3}. Usa os mesmos nomes de tabelas e colunas do snapshot completo, mas menos colunas: seu arquivo de safras tem {4} das {5} colunas, e a tabela data_sources só aparece na prévia em SQLite.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "cc0713d0fad7c191": {
   "src": "No varietal blend records match.",
   "t": "Nenhum registro de corte varietal corresponde.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "cc3a6b537555f6ee": {
+  "src": "Modelled valuation index in US dollars, computed from the release price and the year; not an observed sale price",
+  "t": "Índice de valorização modelado em dólares americanos, calculado a partir do preço de lançamento e do ano; não é um preço de venda observado",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "cc9db3a795571c7e": {
   "src": "Red",
@@ -1175,11 +1715,47 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "cd39fe51d8f00f9d": {
+  "src": "Residual sugar in grams per liter, as entered per wine",
+  "t": "Açúcar residual em gramas por litro, inserido por vinho",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "cf01481f626d5127": {
   "src": "Privacy",
   "t": "Privacidade",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "cffb2e1944a72cc8": {
+  "src": "Free text entered per wine (full snapshot only)",
+  "t": "Texto livre inserido por vinho (só no snapshot completo)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d06de34b81978046": {
+  "src": "{0} fine wine vintage records as SQLite, SQL, CSV and JSON: wineries, wines, varietal blends, tasting descriptors, appellations. Free {1}-vintage sample.",
+  "t": "{0} registros de safras de vinhos finos em SQLite, SQL, CSV e JSON: vinícolas, vinhos, cortes, degustação, denominações. Amostra grátis de {1} safras.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d145b09f5f9bbfcf": {
+  "src": "Monthly build",
+  "t": "Build mensal",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d1b8cf202d02700a": {
+  "src": "Wine app builders",
+  "t": "Desenvolvedores de apps de vinho",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "d3197e53abe7629c": {
+  "src": "Bottle volume in ml ({0} on every row)",
+  "t": "Volume da garrafa em ml ({0} em todas as linhas)",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d31c013adafabdb0": {
   "src": "/ full snapshot",
@@ -1205,11 +1781,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "d66cfc796b34e75b": {
+  "src": "Integer, String",
+  "t": "Inteiro, texto",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "d83b7cb8008d35ea": {
   "src": "WineDB — Relational Fine Wine &amp; Vintage Database",
   "t": "WineDB — banco de dados relacional de vinhos finos e safras",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "d8e1532282ef70db": {
+  "src": "acidity_g_l",
+  "t": "acidity_g_l",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "d8f632ed79e75109": {
   "src": "Database trigger {0} fires on every INSERT or UPDATE to {1}. If the cumulative sum across varieties for a vintage exceeds {2}, SQLite raises an immediate {3}.",
@@ -1235,11 +1823,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "dba2a3c5cfa12cfd": {
+  "src": "residual_sugar_g_l",
+  "t": "residual_sugar_g_l",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "de26f4eea471de1c": {
+  "src": "After checkout you get a permanent download page. The link stays valid and always serves the current edition, so reopening it later gives you the newest build.",
+  "t": "Após o pagamento, você recebe uma página de download permanente. O link continua válido e sempre entrega a edição atual, então, se você reabri-lo mais tarde, receberá o build mais recente.",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "de8dcf43d7979f79": {
   "src": "{0} fine wine vintage records with varietal blends and tasting descriptors. SQLite + {1} normalized CSVs. Free {2}-vintage sample.",
   "t": "{0} registros de safras de vinhos finos com cortes varietais e descritores de degustação. SQLite + {1} CSVs normalizados. Amostra gratuita de {2} safras.",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "debff02cd7aef446": {
+  "src": "Open the free sample, read the data dictionary and run your own queries. The data dictionary says for each column how its values are made, so you can decide whether the full snapshot fits your project before paying.",
+  "t": "Abra a amostra gratuita, leia o dicionário de dados e execute suas próprias consultas. O dicionário de dados informa para cada coluna como seus valores são gerados, para que você possa decidir se o snapshot completo serve ao seu projeto antes de pagar.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "df70fc7991d3f147": {
   "src": "Production",
@@ -1265,11 +1871,23 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "e402eaae4dbbf919": {
+  "src": "Release price in US dollars, as entered",
+  "t": "Preço de lançamento em dólares americanos, como inserido",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e4716fa09f7b0022": {
   "src": "Its varietal composition is {0} ({1}), {2} ({3}), and {4} ({5}).",
   "t": "Sua composição varietal é {0} ({1}), {2} ({3}) e {4} ({5}).",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "e4af674299cced7c": {
+  "src": "Analysts evaluating first",
+  "t": "Analistas que avaliam primeiro",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "e5531adae3c84603": {
   "src": "GitHub Repository",
@@ -1277,11 +1895,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "e716bdec7a8c75c6": {
+  "src": "Appellation class label, as entered",
+  "t": "Classe da denominação, como inserida",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "e9754247dc034afb": {
   "src": "The {0} {1} from {2} is a red wine from {3}, {4}, bottled at {5} ABV in a {6} mL format.",
   "t": "O {1} {0} de {2} é um vinho tinto de {3}, {4}, engarrafado com {5} de teor alcoólico em formato de {6} mL.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "ea7dd3bc108729a4": {
+  "src": "How do I receive the data after paying?",
+  "t": "Como recebo os dados depois de pagar?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "ea97f398dc9991b2": {
+  "src": "How often is WineDB updated?",
+  "t": "Com que frequência o WineDB é atualizado?",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "eb07b2c5d6b4ae2c": {
   "src": "All wineries",
@@ -1301,17 +1937,59 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "edb8220b11d402d0": {
+  "src": "Tasting keyword of the vintage",
+  "t": "Palavra-chave de degustação da safra",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "ee11bf5c4d8c10e1": {
   "src": "Sample Vintages",
   "t": "Safras de amostra",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
  },
+ "ee6fdb3121e58596": {
+  "src": "{0} (SQLite preview only)",
+  "t": "{0} (só na prévia em SQLite)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "eef19c54306daa69": {
   "src": "NULL",
   "t": "NULL",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "ef89ed6fc590518b": {
+  "src": "Alcohol by volume in percent",
+  "t": "Teor alcoólico por volume, em porcentagem",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f1deb4035bd247f1": {
+  "src": "Varietal blend records ({0})",
+  "t": "Registros de cortes varietais ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f1ee2a819e0fe490": {
+  "src": "Wine (cuvee) records ({0})",
+  "t": "Registros de vinhos (cuvées) ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f2b006b509d5fd82": {
+  "src": "SQLite, SQL dump, {0} CSV files, {1} JSON files",
+  "t": "SQLite, dump SQL, {0} arquivos CSV, {1} arquivos JSON",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "f3ae67a2fbc4d684": {
+  "src": "Full snapshot ({0})",
+  "t": "Snapshot completo ({0})",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "f3bb74c3a5164146": {
   "src": "Our engineering desk ({0}) has received your enterprise scope specs. We will review your requirements and send a tailored extraction quote directly to your inbox ({1}) within {2} business hours.",
@@ -1343,6 +2021,12 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "f5c3aafad37b3b26": {
+  "src": "How does the blend sum check work?",
+  "t": "Como funciona a verificação da soma do corte?",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "f7b5170be6a557ac": {
   "src": "Free CC BY {0} sample of {1}, a relational fine wine database in third normal form ({2}): wineries, wines, vintages (ABV, bottle volume, aging, release price), varietal blend percentages, tasting descriptors and appellations.",
   "t": "Amostra gratuita CC BY {0} do {1}, um banco de dados relacional de vinhos finos na terceira forma normal ({2}): vinícolas, vinhos, safras (teor alcoólico, volume da garrafa, amadurecimento, preço de lançamento), percentuais de corte varietal, descritores de degustação e denominações.",
@@ -1355,11 +2039,29 @@
   "by": "claude-opus-5",
   "at": "2026-09-17"
  },
+ "faa871b108a2019f": {
+  "src": "varietal blends",
+  "t": "cortes varietais",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
  "fae869a4e75df4a4": {
   "src": "Blend sum trigger: total = {0} (≤ {1})",
   "t": "Trigger de soma do corte: total = {0} (≤ {1})",
   "by": "claude-opus-5-5",
   "at": "2026-11-06"
+ },
+ "fbaced4bc1bb9381": {
+  "src": "Label, name and URL or ID of each entry (a CSV file in the full snapshot, a table in the sample's SQLite preview)",
+  "t": "Rótulo, nome e URL ou ID de cada entrada (um arquivo CSV no snapshot completo, uma tabela na prévia em SQLite da amostra)",
+  "by": "claude",
+  "at": "2026-11-28"
+ },
+ "fc57e8575d1b31a0": {
+  "src": "{0} is a relational fine wine database in third normal form ({1}): {2} vintage records for {3} wines from {4} wineries, with {5} varietal blend records, {6} tasting descriptors, {7} appellations and a {8}-row data_sources table. The full snapshot ships as SQLite, a SQL dump, CSV and JSON with a data dictionary and a commercial licence; a free {9}-vintage sample is available as CSV and a SQLite preview under CC BY {10}.",
+  "t": "{0} é um banco de dados relacional de vinhos finos na terceira forma normal ({1}): {2} registros de safras de {3} vinhos de {4} vinícolas, com {5} registros de cortes varietais, {6} descritores de degustação, {7} denominações e uma tabela data_sources com {8} linhas. O snapshot completo é entregue em SQLite, dump SQL, CSV e JSON com dicionário de dados e licença comercial; uma amostra gratuita de {9} safras está disponível em CSV e como prévia em SQLite sob a licença CC BY {10}.",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "fd2bbd93da6c0589": {
   "src": "Explore the free sample's cuvees and vintages in a strict third-normal form ({0}) schema, with database-level varietal blend sum triggers ({1}).",
@@ -1378,6 +2080,12 @@
   "t": "{0} tem {1} safras no WineDB ({2}), abrangendo {3}. Fundada em {4} em {5}, {6}.",
   "by": "claude-opus-5",
   "at": "2026-09-17"
+ },
+ "fe8c0d1f9ab53087": {
+  "src": "abv_percent",
+  "t": "abv_percent",
+  "by": "claude",
+  "at": "2026-11-28"
  },
  "fea3362b5755a933": {
   "src": "All vintages",

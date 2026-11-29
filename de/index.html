@@ -5,7 +5,7 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>WineDB — Spitzenwein-Datenbank mit 3.675 Jahrgangseinträgen</title>
-<meta content="Laden Sie 3.675 Jahrgangseinträge zu Spitzenweinen als SQLite oder 7 normalisierte CSVs herunter: Weingüter, Weine, Jahrgänge, Rebsortenanteile, Verkostungsprofile und Appellationen. Kostenlose Beispieldaten mit 59 Jahrgängen." name="description"/>
+<meta content="3.675 Jahrgangsdatensätze edler Weine als SQLite, SQL, CSV und JSON: Weingüter, Weine, Rebsorten, Verkostung, Herkunft. Kostenlos: 59 Jahrgänge." name="description"/>
 <meta content="WineDB Initiative" name="author"/>
 <meta content="index, follow" name="robots"/>
 <meta content="2VE0Ll5xPaIkGjSTkvTenDhcKRLJGPFgVqekvGOIw-4" name="google-site-verification"/>
@@ -25,6 +25,7 @@
 <meta property="og:locale:alternate" content="fr_FR">
 <meta property="og:locale:alternate" content="pt_BR">
 <script src="/i18n/i18n.js?v=5" defer></script>
+<script src="/i18n/attribution.js?v=1" defer></script>
 <!-- /i18n:alternates -->
 <link href="/site.webmanifest" rel="manifest"/>
 <meta content="#1a0b12" name="theme-color"/>
@@ -40,22 +41,123 @@
   "@context": "https://schema.org",
   "@type": "Dataset",
   "name": "WineDB — Relationale Datenbank für Spitzenweine, Jahrgänge & Rebsortenanteile",
-  "description": "Kostenlose Beispieldaten (CC BY 4.0) von WineDB, einer relationalen Spitzenwein-Datenbank in dritter Normalform (3NF): Weingüter, Weine, Jahrgänge (Alkoholgehalt, Flaschenvolumen, Ausbau, Einführungspreis), Rebsortenanteile, Verkostungsdeskriptoren und Appellationen.",
+  "description": "WineDB ist eine relationale Datenbank für edle Weine in dritter Normalform (3NF): 3.675 Jahrgangsdatensätze zu 143 Weinen von 106 Weingütern, mit 7.746 Datensätzen zu Rebsortenanteilen, 18.315 Verkostungsdeskriptoren, 57 Herkunftsbezeichnungen und einer Tabelle data_sources mit 3.746 Zeilen. Der vollständige Snapshot wird als SQLite, SQL-Dump, CSV und JSON mit Datenwörterbuch und kommerzieller Lizenz geliefert; kostenlose Beispieldaten mit 59 Jahrgängen gibt es als CSV und SQLite-Vorschau unter CC BY 4.0.",
   "url": "https://winedb.dataengineered.io/de/",
+  "sameAs": [
+    "https://www.kaggle.com/datasets/dataengineered/winedb-fine-wines-and-vintages",
+    "https://huggingface.co/datasets/Ichlibitiche/winedb-fine-wines-and-vintages",
+    "https://winedb.dataengineered.io/"
+  ],
   "creator": {
     "@type": "Organization",
-    "name": "WineDB Initiative",
-    "url": "https://winedb.dataengineered.io/de/"
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DataEngineered",
+    "url": "https://dataengineered.io"
   },
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "isAccessibleForFree": true,
-  "variableMeasured": [
-    "alcohol by volume percentage",
-    "bottle volume in milliliters",
-    "varietal composition blend percentages"
+  "dateModified": "2026-09-27",
+  "version": "2026.09",
+  "keywords": [
+    "Datenbank für edle Weine",
+    "Weinjahrgänge",
+    "Rebsortenanteile",
+    "Rebsorten",
+    "Verkostungsdeskriptoren",
+    "Herkunftsbezeichnungen",
+    "Weingüter",
+    "SQLite",
+    "relationale Datenbank",
+    "3NF"
   ],
-  "inLanguage": "de",
-  "sameAs": "https://winedb.dataengineered.io/"
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "vintage_year",
+      "description": "Jahrgang der Weinzeile"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "abv_percent",
+      "description": "Alkoholgehalt in Volumenprozent"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "bottle_volume_ml",
+      "description": "Flaschenvolumen in Millilitern"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "aging_regime",
+      "description": "Ausbau in Fass oder Barrique, wie eingegeben"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "release_price_usd",
+      "description": "Erstverkaufspreis in US-Dollar, wie eingegeben"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "valuation_index_usd",
+      "description": "Modellierter Bewertungsindex in US-Dollar, berechnet aus Erstverkaufspreis und Jahrgang; kein beobachteter Verkaufspreis"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "residual_sugar_g_l",
+      "description": "Restzucker in Gramm pro Liter, je Wein eingegeben"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "acidity_g_l",
+      "description": "Säure in Gramm pro Liter, je Wein eingegeben"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "variety_name",
+      "description": "Rebsorte einer Cuvée-Zeile"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "percent",
+      "description": "Anteil der Rebsorte an der Cuvée des Jahrgangs"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "descriptor",
+      "description": "Verkostungsbegriff des Jahrgangs"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "classification",
+      "description": "Klassenangabe der Herkunftsbezeichnung, wie eingegeben"
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "name": "Kostenlose Beispieldaten von WineDB: Jahrgänge als CSV",
+      "contentUrl": "https://winedb.dataengineered.io/samples/vintages.csv",
+      "encodingFormat": "text/csv"
+    },
+    {
+      "@type": "DataDownload",
+      "name": "Kostenlose Beispieldaten von WineDB: SQLite-Vorschau",
+      "contentUrl": "https://winedb.dataengineered.io/samples/winedb.sqlite",
+      "encodingFormat": "application/vnd.sqlite3"
+    }
+  ],
+  "isAccessibleForFree": false,
+  "offers": {
+    "@type": "Offer",
+    "price": "49.00",
+    "priceCurrency": "USD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://buy.stripe.com/bJe8wQf3GdrobDZ0A038407?client_reference_id=winedb_de_home"
+  },
+  "inLanguage": "de"
 }
 </script>
 <!-- JSON-LD Structured Data: FAQPage -->
@@ -66,18 +168,66 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Warum erzwingt WineDB Summen-Constraints für Rebsortenanteile auf Datenbankebene?",
+      "name": "Was enthält der Full Dataset Snapshot für $49?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Anders als in flachen Tabellen, in denen Rebsortenanteile oft zu mathematischen Unmöglichkeiten wie 105% summieren, erzwingt WineDB einen SQLite-Trigger (`trg_check_blend_sum_insert`), der sicherstellt, dass der Gesamtanteil der Rebsorten eines Jahrgangs niemals 100,001% überschreitet (`ABORT`)."
+        "text": "Die vollständige relationale Datenbank: 3.675 Jahrgangsdatensätze zu 143 Weinen von 106 Weingütern, 7.746 Datensätze zu Rebsortenanteilen, 18.315 Verkostungsdeskriptoren, 57 Herkunftsbezeichnungen und eine Tabelle data_sources mit 3.746 Zeilen. Sie wird als SQLite-Datenbank, SQL-Dump, 7 CSV-Dateien und 7 JSON-Dateien geliefert, mit Datenwörterbuch und kommerzieller Lizenz."
       }
     },
     {
       "@type": "Question",
-      "name": "Was ist in den kostenlosen Beispieldaten enthalten und was im $49 Full Dataset Snapshot?",
+      "name": "Was enthalten die kostenlosen Beispieldaten?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Die kostenlosen Beispieldaten (`samples/`) enthalten 59 Beispieljahrgänge in 6 CSV-Tabellen (plus eine SQLite-Vorschau) ($0 / CC BY 4.0). Der $49 Full Dataset Snapshot enthält die vollständige relationale Datenbank (3.675 Jahrgangseinträge, 106 Weingut-Einträge, 143 Weine, 57 Appellationen und eine Tabelle data_sources mit 3.746 Zeilen) als SQLite, SQL-Dump, CSV und JSON, mit Datenwörterbuch und kommerzieller Lizenz."
+        "text": "59 Jahrgänge von 26 Erzeugern in 6 CSV-Dateien plus eine SQLite-Vorschau, unter CC BY 4.0. Sie verwenden dieselben Tabellen- und Spaltennamen wie der vollständige Snapshot, aber weniger Spalten: Ihre Jahrgangsdatei hat 11 der 17 Spalten, und die Tabelle data_sources gibt es nur in der SQLite-Vorschau."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie erhalte ich die Daten nach der Zahlung?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die Bezahlung läuft über Stripe. Nach der Zahlung werden Sie auf eine Download-Seite für die ZIP-Datei geleitet, und Ihre Stripe-Zahlungsbestätigung per E-Mail enthält denselben dauerhaften Link. Der Link bleibt gültig und liefert immer die aktuelle Ausgabe."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie oft wird WineDB aktualisiert?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Jeden Monat ist ein Build geplant, und ein geplanter Build veröffentlicht nur dann eine neue Ausgabe, wenn sich die Daten geändert haben. Die aktuelle Ausgabe ist 2026.09; ihre Daten haben sich zuletzt am 27. September 2026 geändert."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert die Prüfung der Cuvée-Summe?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Zwei SQLite-Trigger, trg_check_blend_sum_insert und trg_check_blend_sum_update, laufen bei jedem Einfügen oder Ändern in der Cuvée-Tabelle. Würden die Anteile eines Jahrgangs zusammen mehr als 100.001 Prozent ergeben, wird der Schreibvorgang abgebrochen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Ist valuation_index_usd ein Marktpreis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nein. Es ist ein modellierter Index, berechnet aus dem Erstverkaufspreis des Weins und dem Jahrgang, und kein Wert stammt aus einem beobachteten Verkauf. Das Datenwörterbuch nennt die Formel."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Woher stammen die Werte?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Beim Erstellen von WineDB wird kein Wert aus einer externen Quelle abgerufen; jede Eingabe ist eine Datei im Build-Repository. Das Datenwörterbuch und die Quellenseite geben Spalte für Spalte an, welche Werte von Hand eingegeben, welche per Formel gesetzt und welche modelliert sind."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Welche Lizenz gilt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Die kostenlosen Beispieldaten und ihre Dokumentation stehen unter CC BY 4.0; Sie dürfen sie also mit Namensnennung nutzen und bearbeiten. Der vollständige Snapshot wird unter einer kommerziellen Datenbanklizenz mit unbefristeten kommerziellen Nutzungsrechten verkauft."
       }
     }
   ],
@@ -306,6 +456,57 @@
 </div>
 </div>
 </section>
+<!-- What the dataset is and who it is for -->
+<section class="arch-section" id="about">
+<div class="section-header">
+<h2 class="section-title">Was <span class="text-gradient-gold">WineDB</span> ist</h2>
+<p class="section-subtitle">Ein relationaler Datensatz zu edlen Weinen mit Erzeugern, Cuvées und Jahrgängen, aufgebaut aus verknüpften Tabellen, die Sie ab dem ersten Download mit SQL abfragen können.</p>
+</div>
+<div class="glass-panel" style="padding: 2rem 2.2rem; margin-bottom: 1.8rem;">
+<p style="margin: 0 0 1rem 0;">WineDB speichert Daten zu edlen Weinen so, wie eine Datenbank sie speichert, nicht wie eine Tabellenkalkulation. Jeder Erzeuger ist eine Zeile in <code class="inline-code">wineries</code>, jede Cuvée eine Zeile in <code class="inline-code">wines</code> und jeder Wein mit Jahrgang eine Zeile in <code class="inline-code">vintages</code>. Die Rebsortenanteile stehen in <code class="inline-code">blends</code>, eine Zeile je Rebsorte und Jahrgang, und die Verkostungsbegriffe in <code class="inline-code">tasting_profiles</code>, eine Zeile je Deskriptor und Jahrgang. Herkunftsbezeichnungen haben eine eigene Tabelle, und eine Tabelle <code class="inline-code">data_sources</code> enthält die Einträge, auf die Jahrgangs- und Weingutzeilen über eine <code class="inline-code">source_id</code> verweisen.</p>
+<p style="margin: 0 0 1rem 0;">Da die Tabellen normalisiert sind (dritte Normalform), wird das Land eines Erzeugers oder die übergeordnete Region einer Herkunftsbezeichnung nur einmal gespeichert und bei Bedarf per Join hinzugefügt. Sie müssen weder wiederholten Text bereinigen noch eine Cuvée-Angabe wie "78% Cabernet, 8% Merlot" zerlegen, bevor Sie summieren oder filtern können: Jeder Anteil ist bereits eine Zahl in einer eigenen Zeile, und die Datenbank weist eine Cuvée zurück, deren Summe 100,001% übersteigt.</p>
+<p style="margin: 0;">Der vollständige Snapshot enthält 3.675 Jahrgangsdatensätze zu 143 Weinen von 106 Weingütern, mit 7.746 Datensätzen zu Rebsortenanteilen, 18.315 Verkostungsdeskriptoren, 57 Herkunftsbezeichnungen und 3.746 Einträgen in <code class="inline-code">data_sources</code>. Die Jahrgänge reichen von 1989 bis 2023. Die kostenlosen Beispieldaten enthalten 59 dieser Jahrgänge von 26 Erzeugern, sodass Sie die Struktur und Ihren Importcode vor dem Kauf prüfen können.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.8rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Tabelle</th>
+<th>Vollständiger Snapshot ($49)</th>
+<th>Kostenlose Beispieldaten</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Jahrgangsdatensätze (<code>vintages</code>)</td><td>3.675</td><td>59</td></tr>
+<tr><td>Weingutdatensätze (<code>wineries</code>)</td><td>106</td><td>26</td></tr>
+<tr><td>Wein-(Cuvée-)Datensätze (<code>wines</code>)</td><td>143</td><td>27</td></tr>
+<tr><td>Datensätze zu Rebsortenanteilen (<code>blends</code>)</td><td>7.746</td><td>171</td></tr>
+<tr><td>Verkostungsdeskriptoren (<code>tasting_profiles</code>)</td><td>18.315</td><td>236</td></tr>
+<tr><td>Datensätze zu Herkunftsbezeichnungen (<code>appellations</code>)</td><td>57</td><td>27</td></tr>
+<tr><td>Einträge in <code>data_sources</code></td><td>3.746</td><td>59 (nur in der SQLite-Vorschau)</td></tr>
+<tr><td>Formate</td><td>SQLite, SQL-Dump, 7 CSV-Dateien, 7 JSON-Dateien</td><td>SQLite-Vorschau, 6 CSV-Dateien</td></tr>
+</tbody>
+</table>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Entwickler von Wein-Apps</h3>
+<p>Nutzen Sie ihn als fertiges relationales Backend für den Prototyp eines Weinkellers, einer Weinkarte oder eines Katalogs: Erzeuger, Cuvées, Jahrgänge und Rebsortenanteile mit bereits angelegten Fremdschlüsseln, sodass Sie Oberflächen und Abfragen bauen können, bevor Sie eigene Daten beschaffen.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Data Engineers</h3>
+<p>Laden Sie die SQLite-Datei direkt oder importieren Sie die CSV- oder JSON-Exporte in PostgreSQL, DuckDB, ein Data Warehouse oder einen DataFrame. Der vollständige Snapshot liefert dieselben Tabellen in jedem Format. Die Beispieldaten verwenden dieselben Tabellen- und Spaltennamen, aber weniger Spalten; für die Beispieldaten geschriebener Code braucht also nur die zusätzlichen Spalten.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>SQL-Lehrende und -Lernende</h3>
+<p>Das Schema ist ein kompaktes Praxisbeispiel für Normalisierung: Eins-zu-viele-Joins von Erzeugern über Weine zu Jahrgängen, eine Cuvée-Tabelle mit mehreren Zeilen je Jahrgang sowie Check-Constraints und Trigger, die Sie lesen, abfragen und testen können.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Analysten, die zuerst prüfen</h3>
+<p>Öffnen Sie die kostenlosen Beispieldaten, lesen Sie das Datenwörterbuch und führen Sie eigene Abfragen aus. Das Datenwörterbuch nennt für jede Spalte, wie ihre Werte entstehen, sodass Sie vor dem Kauf entscheiden können, ob der vollständige Snapshot zu Ihrem Projekt passt.</p>
+</div>
+</div>
+</section>
 <!-- Interactive Sommelier Explorer -->
 <section class="explorer-section" id="explorer">
 <div class="section-header">
@@ -519,12 +720,76 @@
 <div class="arch-card glass-panel">
 <div class="arch-icon">⚖️</div>
 <h3>Trigger zur Summenprüfung der Rebsortenanteile</h3>
-<p>Der Datenbank-Trigger <code>trg_check_blend_sum_insert</code> wird bei jedem INSERT oder UPDATE auf <code>blends</code> ausgelöst. Überschreitet die kumulierte Summe der Rebsorten eines Jahrgangs <code>100.001%</code>, löst SQLite sofort <code>ABORT</code> aus.</p>
+<p>Die Datenbank-Trigger <code>trg_check_blend_sum_insert</code> und <code>trg_check_blend_sum_update</code> lösen bei jedem INSERT oder UPDATE in <code>blends</code> (<code>vintage_blends</code>) aus. Übersteigt die Summe der Rebsorten eines Jahrgangs <code>100.001%</code>, bricht SQLite sofort mit <code>ABORT</code> ab.</p>
 </div>
 <div class="arch-card glass-panel">
 <div class="arch-icon">📖</div>
 <h3>Dokumentierte Felder</h3>
 <p>Jede Tabelle und Spalte ist im <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">Datenwörterbuch</a> beschrieben, auch wie ihre Werte entstehen.</p>
+</div>
+</div>
+</section>
+<!-- Field reference (from DATA_DICTIONARY.md) -->
+<section class="arch-section" id="fields" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Wichtigste <span class="text-gradient-gold">Felder</span></h2>
+<p class="section-subtitle">Die Spalten, die die meisten Projekte nutzen, nach Tabelle. Das Datenwörterbuch führt jede Spalte mit ihrem Typ, ihrer Einschränkung und der Entstehung ihrer Werte auf.</p>
+</div>
+<div class="table-container glass-panel" style="margin-bottom: 1.4rem;">
+<table class="data-table">
+<thead>
+<tr>
+<th>Tabelle</th>
+<th>Feld</th>
+<th>Typ</th>
+<th>Beschreibung</th>
+</tr>
+</thead>
+<tbody>
+<tr><td><code>vintages</code></td><td><code>vintage_id</code></td><td>Ganzzahl</td><td>Eindeutige Zeilenkennung; der Schlüssel, auf den Cuvée- und Verkostungszeilen verweisen</td></tr>
+<tr><td><code>vintages</code></td><td><code>winery_name</code>, <code>wine_name</code></td><td>Zeichenkette</td><td>Erzeuger und Wein (Cuvée) der Zeile</td></tr>
+<tr><td><code>vintages</code></td><td><code>vintage_year</code></td><td>Ganzzahl</td><td>Jahrgang</td></tr>
+<tr><td><code>vintages</code></td><td><code>abv_percent</code></td><td>Gleitkommazahl</td><td>Alkoholgehalt in Volumenprozent, zwischen 0 und 25</td></tr>
+<tr><td><code>vintages</code></td><td><code>bottle_volume_ml</code></td><td>Ganzzahl</td><td>Flaschenvolumen in ml (750 in jeder Zeile)</td></tr>
+<tr><td><code>vintages</code></td><td><code>aging_regime</code></td><td>Zeichenkette</td><td>Ausbau in Fass oder Barrique, wie eingegeben</td></tr>
+<tr><td><code>vintages</code></td><td><code>release_price_usd</code></td><td>Gleitkommazahl</td><td>Erstverkaufspreis in US-Dollar, wie eingegeben</td></tr>
+<tr><td><code>vintages</code></td><td><code>valuation_index_usd</code></td><td>Gleitkommazahl</td><td>Ein modellierter Index, berechnet aus Erstverkaufspreis und Jahrgang, kein beobachteter Verkaufspreis</td></tr>
+<tr><td><code>vintages</code></td><td><code>residual_sugar_g_l</code>, <code>acidity_g_l</code></td><td>Gleitkommazahl</td><td>Restzucker und Säure in g/L, je Wein eingegeben (nur im vollständigen Snapshot)</td></tr>
+<tr><td><code>vintages</code></td><td><code>organic_certification</code></td><td>Zeichenkette</td><td>Freitext, je Wein eingegeben (nur im vollständigen Snapshot)</td></tr>
+<tr><td><code>vintages</code></td><td><code>source_id</code>, <code>source_url</code></td><td>Ganzzahl, Zeichenkette</td><td>Verweis auf den Eintrag der Zeile in <code>data_sources</code> und die dort erfasste URL</td></tr>
+<tr><td><code>blends</code></td><td><code>variety_name</code>, <code>percent</code></td><td>Zeichenkette, Gleitkommazahl</td><td>Rebsorte und ihr Anteil am Jahrgang; die Anteile eines Jahrgangs dürfen 100.001 nicht übersteigen</td></tr>
+<tr><td><code>tasting_profiles</code></td><td><code>descriptor</code></td><td>Zeichenkette</td><td>Verkostungsbegriff wie Schwarze Johannisbeere, Graphit oder Vanille</td></tr>
+<tr><td><code>wineries</code></td><td><code>name</code>, <code>country</code>, <code>region</code>, <code>founded_year</code></td><td>Zeichenkette, Ganzzahl</td><td>Name des Erzeugers, Land, Weinregion und Gründungsjahr, wie eingegeben</td></tr>
+<tr><td><code>wines</code></td><td><code>wine_type</code>, <code>appellation_name</code></td><td>Zeichenkette</td><td>Stil (rot, weiß, ...) und Herkunftsbezeichnung der Cuvée</td></tr>
+<tr><td><code>appellations</code></td><td><code>name</code>, <code>country</code>, <code>classification</code>, <code>parent_region</code></td><td>Zeichenkette</td><td>Herkunftsbezeichnung, ihr Land, ihre Klassenangabe wie eingegeben und die übergeordnete Region</td></tr>
+<tr><td><code>data_sources</code></td><td><code>source_type</code>, <code>source_name</code>, <code>source_url_or_id</code></td><td>Zeichenkette</td><td>Bezeichnung, Name und URL oder ID jedes Eintrags (eine CSV-Datei im vollständigen Snapshot, eine Tabelle in der SQLite-Vorschau der Beispieldaten)</td></tr>
+</tbody>
+</table>
+</div>
+<p style="max-width: 860px; margin: 0 auto; color: var(--text-muted); font-size: 0.95rem;">In der SQLite-Datei heißen die Jahrgangs- und die Cuvée-Tabelle <code class="inline-code">wine_vintages</code> und <code class="inline-code">vintage_blends</code>; die CSV- und JSON-Dateien verwenden die oben genannten Kurznamen. Die vollständige Tabelle <code class="inline-code">vintages</code> hat 17 Spalten, die der Beispieldaten 11. Lesen Sie das <a href="/DATA_DICTIONARY.md" style="color: #d4af37; text-decoration: underline;">Datenwörterbuch</a> und die <a href="/SOURCES.md" style="color: #d4af37; text-decoration: underline;">Quellenseite</a>, bevor Sie sich auf ein Feld verlassen: Sie geben Spalte für Spalte an, welche Werte von Hand eingegeben, welche per Formel gesetzt und welche modelliert sind.</p>
+</section>
+<!-- Editions & updates -->
+<section class="arch-section" id="updates" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Ausgaben &amp; <span class="text-gradient-gold">Aktualisierungen</span></h2>
+<p class="section-subtitle">Jeder veröffentlichte Build ist eine Ausgabe, benannt nach Jahr und Monat.</p>
+</div>
+<div class="arch-grid">
+<div class="arch-card glass-panel">
+<h3>Aktuelle Ausgabe: 2026.09</h3>
+<p>Der angebotene Snapshot ist die Ausgabe 2026.09. Seine Daten haben sich zuletzt am 27. September 2026 geändert, als der Build des vollständigen Korpus veröffentlicht wurde.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Monatlicher Build</h3>
+<p>Jeden Monat ist ein Build geplant. Ein geplanter Build veröffentlicht nur dann eine neue Ausgabe, wenn sich die Daten seit der letzten geändert haben, statt dieselben Daten neu zu datieren.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Ein Link, aktuelle Ausgabe</h3>
+<p>Nach dem Kauf erhalten Sie eine dauerhafte Download-Seite. Der Link bleibt gültig und liefert immer die aktuelle Ausgabe; wenn Sie ihn später erneut öffnen, erhalten Sie also den neuesten Build.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Prüfung der Anzahlen</h3>
+<p>Der Build schlägt fehl, wenn die Anzahl der Jahrgänge, Weingüter oder Datenquellen von den Zahlen auf dieser Seite abweicht; diese drei Anzahlen stimmen also immer mit der heruntergeladenen Datei überein.</p>
 </div>
 </div>
 </section>
@@ -586,6 +851,47 @@
 </div>
 <p class="custom-line" style="margin-top:24px;text-align:center;font-size:0.88rem;color:var(--text-muted);">Individuelle Arbeiten (Teilmengen, Extraktionspipelines, Schema-Mapping): ab $99 — <a href="#enterprise-contact" style="color:var(--color-gold);text-decoration:underline;">kontaktieren Sie uns</a></p>
 </section>
+<!-- BEGIN:faq (mirrored in the FAQPage JSON-LD) -->
+<section class="arch-section" id="faq" style="padding-top: 3rem;">
+<div class="section-header">
+<h2 class="section-title">Häufig gestellte <span class="text-gradient-gold">Fragen</span></h2>
+</div>
+<div class="arch-grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
+<div class="arch-card glass-panel">
+<h3>Was enthält der Full Dataset Snapshot für $49?</h3>
+<p>Die vollständige relationale Datenbank: 3.675 Jahrgangsdatensätze zu 143 Weinen von 106 Weingütern, 7.746 Datensätze zu Rebsortenanteilen, 18.315 Verkostungsdeskriptoren, 57 Herkunftsbezeichnungen und eine Tabelle data_sources mit 3.746 Zeilen. Sie wird als SQLite-Datenbank, SQL-Dump, 7 CSV-Dateien und 7 JSON-Dateien geliefert, mit Datenwörterbuch und kommerzieller Lizenz.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Was enthalten die kostenlosen Beispieldaten?</h3>
+<p>59 Jahrgänge von 26 Erzeugern in 6 CSV-Dateien plus eine SQLite-Vorschau, unter CC BY 4.0. Sie verwenden dieselben Tabellen- und Spaltennamen wie der vollständige Snapshot, aber weniger Spalten: Ihre Jahrgangsdatei hat 11 der 17 Spalten, und die Tabelle data_sources gibt es nur in der SQLite-Vorschau.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Wie erhalte ich die Daten nach der Zahlung?</h3>
+<p>Die Bezahlung läuft über Stripe. Nach der Zahlung werden Sie auf eine Download-Seite für die ZIP-Datei geleitet, und Ihre Stripe-Zahlungsbestätigung per E-Mail enthält denselben dauerhaften Link. Der Link bleibt gültig und liefert immer die aktuelle Ausgabe.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Wie oft wird WineDB aktualisiert?</h3>
+<p>Jeden Monat ist ein Build geplant, und ein geplanter Build veröffentlicht nur dann eine neue Ausgabe, wenn sich die Daten geändert haben. Die aktuelle Ausgabe ist 2026.09; ihre Daten haben sich zuletzt am 27. September 2026 geändert.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Wie funktioniert die Prüfung der Cuvée-Summe?</h3>
+<p>Zwei SQLite-Trigger, trg_check_blend_sum_insert und trg_check_blend_sum_update, laufen bei jedem Einfügen oder Ändern in der Cuvée-Tabelle. Würden die Anteile eines Jahrgangs zusammen mehr als 100.001 Prozent ergeben, wird der Schreibvorgang abgebrochen.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Ist valuation_index_usd ein Marktpreis?</h3>
+<p>Nein. Es ist ein modellierter Index, berechnet aus dem Erstverkaufspreis des Weins und dem Jahrgang, und kein Wert stammt aus einem beobachteten Verkauf. Das Datenwörterbuch nennt die Formel.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Woher stammen die Werte?</h3>
+<p>Beim Erstellen von WineDB wird kein Wert aus einer externen Quelle abgerufen; jede Eingabe ist eine Datei im Build-Repository. Das Datenwörterbuch und die Quellenseite geben Spalte für Spalte an, welche Werte von Hand eingegeben, welche per Formel gesetzt und welche modelliert sind.</p>
+</div>
+<div class="arch-card glass-panel">
+<h3>Welche Lizenz gilt?</h3>
+<p>Die kostenlosen Beispieldaten und ihre Dokumentation stehen unter CC BY 4.0; Sie dürfen sie also mit Namensnennung nutzen und bearbeiten. Der vollständige Snapshot wird unter einer kommerziellen Datenbanklizenz mit unbefristeten kommerziellen Nutzungsrechten verkauft.</p>
+</div>
+</div>
+</section>
+<!-- END:faq -->
 <!-- On-Page Enterprise Scope Request Form & Contact Section -->
 <section class="arch-section" id="enterprise-contact" style="padding-top: 3rem; max-width: 860px; margin: 0 auto 4rem auto;">
 <div class="glass-panel" style="padding: 2.5rem; border-radius: 24px; border: 1px solid rgba(212, 175, 55, 0.35); box-shadow: 0 20px 50px rgba(0,0,0,0.6);">
@@ -641,7 +947,7 @@
 <textarea class="form-textarea" id="page-req-scope" placeholder="Beschreiben Sie Ihren genauen Abdeckungsbedarf (z. B. 'Wir benötigen historische Preise über 10 Jahre und Cuvée-Anteile für alle Grands Crus Classés in Pauillac und Margaux, täglich aktualisiert per Apify-Webhook...')" required="" style="min-height: 120px;"></textarea>
 </div>
 <div class="form-success-alert" id="page-form-success-box" style="display: none; margin-bottom: 1.5rem;">
-<h4 style="margin: 0 0 0.5rem 0; color: #fff;">🎉 Individueller Umfang erfasst!</h4>
+<h3 style="margin: 0 0 0.5rem 0; color: #fff; font-size: 1rem;">🎉 Individueller Umfang erfasst!</h3>
 <p style="margin: 0; font-size: 0.88rem;">Unser Engineering-Team (<code>winedb@dataengineered.io</code>) hat Ihre Enterprise-Spezifikationen erhalten. Wir prüfen Ihre Anforderungen und senden Ihnen innerhalb von 4 Geschäftsstunden ein maßgeschneidertes Extraktionsangebot direkt per E-Mail (<strong id="page-sent-email-display" style="color: #d4af37;"></strong>).</p>
 <div style="margin-top: 1rem;">
 <a class="btn btn-secondary" href="#" id="page-fallback-mailto-btn" style="font-size: 0.8rem; padding: 0.5rem 1rem;">Anfrage kopieren und per E-Mail senden</a>
@@ -798,6 +1104,6 @@
   "retry": "Erneut senden →"
 }
 </script>
-<script src="/app.js?v=2.1.7"></script>
+<script src="/app.js?v=2.1.8"></script>
 </body>
 </html>
